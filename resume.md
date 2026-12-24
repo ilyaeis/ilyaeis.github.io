@@ -2,7 +2,7 @@
 
 R&D engineer, 3D reconstruction. Giraffe360, Riga, Latvia, since July 2025. Bachelor's student at Riga Technical University until 2028.
 
-ilya.safronos@gmail.com | [github.com/ilyaeis](https://github.com/ilyaeis) | [linkedin.com/in/iļja-safronovs-eis](https://www.linkedin.com/in/i%C4%BCja-safronovs-eis) | [ilyaeis.github.io](https://ilyaeis.github.io/)
+ilya.safronos@gmail.com | [github.com/ilyaeis](https://github.com/ilyaeis) | [linkedin.com/in/ilja-safronovs](https://www.linkedin.com/in/ilja-safronovs) | [ilyaeis.github.io](https://ilyaeis.github.io/)
 
 I work on 3D Gaussian splatting at Giraffe360: a pipeline that turns sparse 360° panoramas and LiDAR scans into splats, in PyTorch and CUDA. Most of my work starts with a reconstruction that looks wrong. **I find the cause and fix it in our training code.** I led three engineers on a new 3D reconstruction feature (Oct 2026).
 
