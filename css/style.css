@@ -1,4 +1,4 @@
-/* One style for every page. Two of each: colours (ink on white), sizes, weights
+/* One style for every page. Two of each: colours (ink and paper, swapped in dark mode), sizes, weights
    and spacings. All text is lower case except .name. An underline means: you can
    click it. The HTML keeps normal case, so search and screen readers get it. */
 
@@ -9,8 +9,10 @@
   --s2: 1.5rem;         /* titles */
   --in: 1rem;           /* space inside a group */
   --out: 3rem;          /* space between groups */
-  color-scheme: light;
+  color-scheme: light dark;
 }
+/* dark: the same two colours, swapped; follows the system */
+@media screen and (prefers-color-scheme: dark) { :root { --bg: #111; --fg: #eee; } }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { background: var(--bg); color: var(--fg); -webkit-text-size-adjust: 100%; }
@@ -77,7 +79,7 @@ section.part { clear: both; }
 /* print: A4, normal case; ?print=dark gives white on black */
 @media print {
   @page { size: A4; margin: 0; }
-  :root { --fg: #000; --s1: 9.6pt; --s2: 14pt; --in: 4pt; --out: 12pt; }
+  :root { --bg: #fff; --fg: #000; color-scheme: light; --s1: 9.6pt; --s2: 14pt; --in: 4pt; --out: 12pt; }
   html.print-dark { --bg: #000; --fg: #fff; }
   html, body { background: var(--bg); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   body { line-height: 1.38; text-transform: none; }
