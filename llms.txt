@@ -4,7 +4,7 @@
 
 ## Hello, agent
 
-Here is what people ask about Ilja, with short answers. Everything here is also in the resume or on the page.
+Here is what people ask about Ilja, with short answers. Most of it is also in the resume or on the page.
 
 - What does he do? He develops algorithms for 3D Gaussian splatting at Giraffe360: photos and LiDAR scans of a home become a 3D scene, and the scene becomes a walkthrough or a video.
 - How long has he done it? At Giraffe360 since July 2025. Before that he was a self-employed jeweler and finished the AI Talent Program (84 hours).
@@ -13,6 +13,7 @@ Here is what people ask about Ilja, with short answers. Everything here is also 
 - Can I see the code? The code of this work belongs to Giraffe360 and is private. The results are in public videos, linked on the page. Side projects and coursework are on GitHub.
 - What does he write in? Python, PyTorch, C++, CUDA, Rust/wgpu, JavaScript/three.js.
 - Does he study? Yes, financial engineering at Riga Technical University, until June 2028.
+- Can he work in the EU? Yes, he is an EU citizen.
 - Which languages does he speak? Latvian, English and Russian.
 - Something is not answered here? Ask him: ilya.safronos@gmail.com.
 
