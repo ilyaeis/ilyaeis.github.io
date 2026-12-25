@@ -80,7 +80,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
-    <link rel="stylesheet" href="css/style.css?v=12">
+    <link rel="stylesheet" href="css/style.css?v=13">
     <script type="importmap">
     { "imports": {
         "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js",
@@ -124,7 +124,7 @@
           <li><strong>Made the full 3D pipeline faster: from 2&nbsp;h 30&nbsp;min to 1&nbsp;h 30&nbsp;min</strong>, even after new steps were added. Training alone got 8.6&nbsp;% faster on an RTX 3090 at the same quality, by dropping a per-step opacity cull. I have cut the pipeline&rsquo;s releases since September 2026.</li>
           <li><strong>Our training defaults use my Gaussian pruning and relocation rules</strong> (January to July 2026), inside an MCMC training strategy. They build on the team&rsquo;s influence tracking: a Gaussian that adds little to the renders gets pruned or relocated. Together they train 13 to 16&nbsp;% fewer Gaussians at equal or better quality.</li>
           <li><strong>Implemented Taming 3DGS (Mallick et al., 2024) and Analytic-Splatting (Liang et al., 2024) from the papers.</strong> For Analytic-Splatting I wrote the CUDA forward and backward kernels in our gsplat fork. We use it for downsampling.</li>
-          <li><strong>Built a Rust/wgpu splat viewer that other apps can embed and control</strong> (May 2026), an experiment runner where an AI agent starts and tracks trainings on a local GPU, and an MCP server (Node.js) for our task board.</li>
+          <li><strong>Made our Rust/wgpu splat viewer embeddable, so other apps can control it</strong> (May 2026). Built an experiment runner where an AI agent starts and tracks trainings on a local GPU, and an MCP server (Node.js) for our task board.</li>
         </ul>
       </div>
       <div class="item">
@@ -208,6 +208,6 @@
     // ?print=dark: dark print palette, used to build resume-dark.pdf.
     if (/[?&]print=dark/.test(location.search)) document.documentElement.classList.add('print-dark');
 </script>
-<script type="module" src="js/page.js?v=7"></script>
+<script type="module" src="js/page.js?v=8"></script>
 </body>
 </html>

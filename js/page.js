@@ -36,7 +36,7 @@ if (me && window.WebGLRenderingContext) {
         hint(' Loading 3D…');
         if (sw) sw.hidden = false;
         show();
-        import('./head.js?v=4').then(m => m.mountHead(me, { onLive: () => { live = true; hint(' Drag to turn.'); } }))
+        import('./head.js?v=5').then(m => m.mountHead(me, { onLive: () => { live = true; hint(' Drag to turn.'); } }))
             .then(v => { viewer = v; if (want !== 'splat') show(); })
             .catch(err => { hint(''); if (sw) sw.hidden = true; console.error('head: load failed', err); });
     });

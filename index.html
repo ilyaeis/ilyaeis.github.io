@@ -44,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
-<link rel="stylesheet" href="css/style.css?v=12">
+<link rel="stylesheet" href="css/style.css?v=13">
 <!-- import map for js/head.js; Spark needs three/addons/ too -->
 <script type="importmap">
 { "imports": {
@@ -65,7 +65,7 @@
     </div>
     <figcaption><span class="me-switch" role="group" aria-label="Show the head as" hidden><button type="button" data-mode="splat" aria-pressed="true">splat</button> or <button type="button" data-mode="mesh" aria-pressed="false">mesh</button></span></figcaption>
   </figure>
-  <p><strong>Ilja Safronovs</strong><br>R&amp;D engineer at Giraffe360, Riga, since July 2025.<br>Bachelor&rsquo;s student at Riga Technical University, until 2028.</p>
+  <p><strong>Ilja Safronovs</strong><br>R&amp;D engineer in 3D reconstruction at Giraffe360, Riga, since July 2025.<br>Bachelor&rsquo;s student at Riga Technical University, until 2028.</p>
   <h1>I change how Gaussian splats are trained, so they look&nbsp;right.</h1>
   <p class="links">
     <a href="resume.html">Resume</a>
@@ -76,13 +76,20 @@
   </p>
 </section>
 
+<section class="lines" id="code" aria-label="Results">
+  <p>My Gaussian pruning and relocation rules are our training defaults.</p>
+  <p>I made the full 3D pipeline faster: from 2&nbsp;h 30&nbsp;min to 1&nbsp;h 30&nbsp;min, even after new steps were added.</p>
+  <p>I led three engineers on a new 3D reconstruction feature, now in production. Next, I want to grow into leading a team.</p>
+</section>
+
 <section id="work" aria-label="Work">
+  <p class="note">These are not photos. Each picture is a frame from a 3D scene that we built from a camera scan.</p>
   <ul class="grid">
     <li><a href="https://www.instagram.com/p/DZsNRB8o772/">
-      <img src="assets/work/windows.webp" width="752" height="501" alt="The same window in a splat before and after: a grey blur outside, then trees and a road" decoding="async">
+      <img src="assets/work/windows.webp" width="752" height="501" alt="The same window in a splat before and after: a green blur outside, then separate trees in a garden" decoding="async">
       <strong>Clear windows and mirrors.</strong> <span>Default in all Giraffe360 Gaussian splat videos since June 2026.</span></a></li>
     <li><a href="https://www.instagram.com/p/Dd9ODBVIHhE/">
-      <img src="assets/work/looped.webp" width="1080" height="720" alt="Frame of a looped drone video: a bright living room with a wooden floor" decoding="async">
+      <img src="assets/work/looped.webp" width="1080" height="720" alt="Frame of a looped drone video: a bright living room with plants and a wooden floor" decoding="async">
       <strong>Looped drone video.</strong> <span>My hackathon idea, now a product.</span></a></li>
     <li><a href="https://www.instagram.com/p/DgaFXZWInQc/">
       <img src="assets/work/outside.webp" width="1080" height="720" alt="Frame of an outside drone video: a red wooden house with a terrace" decoding="async" loading="lazy">
@@ -91,17 +98,11 @@
       <img src="assets/work/walkthrough.webp" width="1080" height="720" alt="Frame of a 3D Walkthrough: a living room with a view of the dunes and the sea" decoding="async" loading="lazy">
       <strong>3D Walkthrough.</strong> <span>I improved the reconstruction behind it.</span></a></li>
   </ul>
-</section>
-
-<section class="lines" id="code" aria-label="More work">
-  <p>My Gaussian pruning and relocation rules are our training defaults.</p>
-  <p>I made the full 3D pipeline faster: from 2&nbsp;h 30&nbsp;min to 1&nbsp;h 30&nbsp;min, even after new steps were added.</p>
-  <p>I led three engineers on a new 3D reconstruction feature, now in production. Next, I want to grow into leading a team.</p>
   <p>With the R&amp;D team at Giraffe360. Pictures: frames from Giraffe360&rsquo;s public videos.</p>
 </section>
 
 </main>
 
-<script type="module" src="js/page.js?v=7"></script>
+<script type="module" src="js/page.js?v=8"></script>
 </body>
 </html>

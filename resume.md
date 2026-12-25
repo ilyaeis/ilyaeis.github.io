@@ -19,7 +19,7 @@ Riga, July 2025 to present
 - **Made the full 3D pipeline faster: from 2 h 30 min to 1 h 30 min**, even after new steps were added. Training alone got 8.6 % faster on an RTX 3090 at the same quality, by dropping a per-step opacity cull. I have cut the pipeline's releases since September 2026.
 - **Our training defaults use my Gaussian pruning and relocation rules** (January to July 2026), inside an MCMC training strategy. They build on the team's influence tracking: a Gaussian that adds little to the renders gets pruned or relocated. Together they train 13 to 16 % fewer Gaussians at equal or better quality.
 - **Implemented Taming 3DGS (Mallick et al., 2024) and Analytic-Splatting (Liang et al., 2024) from the papers.** For Analytic-Splatting I wrote the CUDA forward and backward kernels in our gsplat fork. We use it for downsampling.
-- **Built a Rust/wgpu splat viewer that other apps can embed and control** (May 2026), an experiment runner where an AI agent starts and tracks trainings on a local GPU, and an MCP server (Node.js) for our task board.
+- **Made our Rust/wgpu splat viewer embeddable, so other apps can control it** (May 2026). Built an experiment runner where an AI agent starts and tracks trainings on a local GPU, and an MCP server (Node.js) for our task board.
 
 ### Verba, Jeweler, self-employed
 

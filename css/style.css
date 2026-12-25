@@ -57,7 +57,10 @@ p > a, li > a, .links a { display: inline-block; padding: 10px 0; margin: -10px 
 .grid strong { color: var(--green); }
 .grid a:hover strong { text-decoration: underline; text-underline-offset: 0.2em; }
 .grid img { margin-bottom: 12px; }
-.lines { max-width: 40rem; }
+.lines, .note { max-width: 40rem; }
+.hero + .lines { margin-top: 24px; }
+.note { margin-top: 64px; }
+.note + .grid { margin-top: 24px; }
 .lines p + p { margin-top: 12px; }
 
 /* resume and certificates: title on the left, text on the right */

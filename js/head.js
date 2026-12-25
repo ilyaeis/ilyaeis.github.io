@@ -1,6 +1,7 @@
 // The head: a small three.js + Spark splat viewer, on index.html and resume.html.
 // Loaded after load, when the page is idle and the stage is visible.
-// Drag = orbit round the head. A slow turn runs until the first drag.
+// Drag = orbit round the head. Until the first drag it swings slowly to both
+// sides and never turns its back.
 // setMode('mesh') swaps in the textured mesh of the same capture, for a
 // comparison; the GLB loads only on the first switch. The mesh is lit with
 // flat shading, so its facets show and it does not look like the splat.
@@ -14,7 +15,7 @@ const MESH_URL = 'assets/head/head-mesh.glb';
 const TARGET = new THREE.Vector3(0, -0.03, 0);
 const DIST = 0.85, FOV = 30;
 const PITCH_LIMIT = 0.35;                // rad, up and down
-const SPIN = 0.3;                        // rad/s, idle turn
+const SWING = 0.6, SWING_SPEED = 0.55;   // rad to each side, rad/s of the sine
 const DRAG_GAIN = 0.01;                  // rad per CSS px
 const DAMP = 10;                         // 1/s
 const DPR_MAX = 2;
@@ -70,14 +71,14 @@ export async function mountHead(stage, { onLive } = {}) {
     stage.appendChild(renderer.domElement);
 
     // the canvas fades in over the poster once the splat has sorted (a few frames)
-    let last = 0, visible = true, frames = 0;
+    let last = 0, swing = 0, visible = true, frames = 0;
     new IntersectionObserver(([e]) => { visible = e.isIntersecting; }, { threshold: 0 }).observe(stage);
     const tick = now => {
         requestAnimationFrame(tick);
         const dt = Math.min((now - last) / 1000 || 0, 0.1);
         last = now;
         if (!visible) return;
-        if (spin) tYaw += SPIN * dt;
+        if (spin) tYaw = SWING * Math.sin(swing += SWING_SPEED * dt);
         const k = 1 - Math.exp(-DAMP * dt);
         yaw += (tYaw - yaw) * k;
         pitch += (tPitch - pitch) * k;
