@@ -59,47 +59,6 @@ if (ab) {
     for (const b of buttons) b.addEventListener('click', () => { clearInterval(timer); set(b.dataset.mode); });
 }
 
-// The research tree: point at a branch, or pick it, and the line below says what
-// that research was about. A second tap on it, or a tap beside the tree, clears it.
-const tree = document.getElementById('tree');
-if (tree) {
-    const img = tree.querySelector('img'), buttons = [...tree.querySelectorAll('[data-pick]')];
-    fetch(img.getAttribute('src')).then(r => r.ok ? r.text() : Promise.reject(r.status)).then(text => {
-        const svg = document.importNode(new DOMParser().parseFromString(text, 'image/svg+xml').documentElement, true);
-        const branches = [...svg.querySelectorAll('[data-branch]')];
-        let picked = '';
-        const show = key => {
-            svg.classList.toggle('picked', !!key);
-            for (const g of branches) g.classList.toggle('on', g.dataset.branch === key);
-            for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.pick === key));
-            for (const p of tree.querySelectorAll('[data-about]')) p.classList.toggle('on', p.dataset.about === key);
-        };
-        const pick = key => { picked = picked === key ? '' : key; show(picked); };
-        const wire = (el, key) => {
-            el.addEventListener('click', e => { e.stopPropagation(); pick(key); });
-            el.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') show(key); });
-            el.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') show(picked); });
-        };
-        for (const g of branches) wire(g, g.dataset.branch);
-        for (const b of buttons) wire(b, b.dataset.pick);
-        svg.addEventListener('click', () => { picked = ''; show(''); });
-        svg.setAttribute('role', 'img');
-        svg.setAttribute('aria-label', img.alt);
-        img.replaceWith(svg);
-        tree.classList.add('live');
-        show('');
-        if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        svg.classList.add('wait');              // it grows once, when it comes into view
-        const io = new IntersectionObserver(entries => {
-            if (!entries.some(e => e.isIntersecting)) return;
-            io.disconnect();
-            svg.classList.replace('wait', 'grow');
-            svg.addEventListener('transitionend', e => { if (e.target === svg) svg.classList.remove('grow'); });
-        }, { threshold: 0.3 });
-        io.observe(svg.parentNode);         // not the svg: the clip hides it from the observer
-    }).catch(err => console.error('tree: load failed', err));
-}
-
 // The looped drone drawing.
 const plan = document.getElementById('loop-plan');
 if (plan) import('./loop.js?v=1').then(m => m.mountLoop(plan, document.getElementById('loop-view')));
