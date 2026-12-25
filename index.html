@@ -44,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap">
-<link rel="stylesheet" href="css/style.css?v=10">
+<link rel="stylesheet" href="css/style.css?v=11">
 <!-- import map for js/head.js; Spark needs three/addons/ too -->
 <script type="importmap">
 { "imports": {
@@ -63,7 +63,7 @@
     <div class="me-stage" id="me-stage" role="img" aria-label="Ilja's head as a 3D Gaussian splat. Drag to turn it.">
       <img src="assets/head/poster.webp" alt="" width="220" height="220" decoding="async" fetchpriority="low">
     </div>
-    <figcaption>Me in 3D<span class="me-switch" role="group" aria-label="Show the head as" hidden>: <button type="button" data-mode="splat" aria-pressed="true">splat</button> or <button type="button" data-mode="mesh" aria-pressed="false">mesh</button></span>.<span class="me-how"> Phone video, COLMAP, gsplat. Mesh: PGSR.</span><span class="me-hint"></span></figcaption>
+    <figcaption>Me in 3D<span class="me-switch" role="group" aria-label="Show the head as" hidden>: <button type="button" data-mode="splat" aria-pressed="true">splat</button> or <button type="button" data-mode="mesh" aria-pressed="false">mesh</button></span>.<span class="me-hint"></span></figcaption>
   </figure>
   <div class="who">
     <p><strong>Ilja Safronovs</strong><br><span class="kicker">R&amp;D engineer at Giraffe360, Riga, since July 2025.</span><br><span class="kicker">Bachelor&rsquo;s student at Riga Technical University, until 2028.</span></p>
@@ -71,77 +71,39 @@
   <h1>I change how Gaussian splats are trained, so they look&nbsp;right.</h1>
   <p class="actions">
     <a class="btn" href="resume.html">Resume</a>
-    <a class="btn" href="resume.pdf">PDF</a>
     <a class="btn" href="mailto:ilya.safronos@gmail.com">Email</a>
-  </p>
-</section>
-
-<section class="sec" id="work">
-  <h2>Work</h2>
-  <div class="sec-body wide">
-  <ul class="proof shots">
-    <li>
-      <figure class="shot pair">
-        <img src="assets/work/windows-before.webp" width="720" height="620" alt="Before: a splat of a loft room, the view behind the big window is a grey blur" decoding="async">
-        <img src="assets/work/windows-after.webp" width="720" height="620" alt="After: the same room, trees, houses and wires behind the window are sharp" decoding="async">
-      </figure>
-      <p>Giraffe360's 3D videos had blurry windows, outdoor views and mirrors. I found the cause and fixed it in our training code. The default in all Giraffe360 Gaussian splat videos since June 2026.</p>
-      <p class="detail"><a class="small-link" href="https://www.instagram.com/p/DZsNRB8o772/">Before and after: Giraffe360&rsquo;s post &nearr;</a></p>
-    </li>
-    <li>
-      <figure class="shot"><img src="assets/work/looped.webp" width="1600" height="1066" alt="Frame of a looped drone video: a bright living room with a wooden floor" decoding="async" loading="lazy"></figure>
-      <p>The looped drone video started as my hackathon idea. Now it is a product.</p>
-      <p class="detail"><a class="small-link" href="https://www.instagram.com/p/Dd9ODBVIHhE/">Looped drone video: Giraffe360&rsquo;s post &nearr;</a></p>
-    </li>
-    <li>
-      <figure class="shot"><img src="assets/work/outside.webp" width="1080" height="720" alt="Frame of an outside drone video: a red wooden house with a terrace, seen from above the lawn" decoding="async" loading="lazy"></figure>
-      <p>I trained the outside 3D reconstruction for the Gen5 Camera.</p>
-      <p class="detail"><a class="small-link" href="https://www.instagram.com/p/DgaFXZWInQc/">Outside drone video: Giraffe360&rsquo;s post &nearr;</a></p>
-    </li>
-    <li>
-      <figure class="shot"><img src="assets/work/walkthrough.webp" width="1080" height="720" alt="Frame of a 3D Walkthrough: a living room with a view of the dunes and the sea" decoding="async" loading="lazy"></figure>
-      <p>I improved the reconstruction behind the 3D Walkthrough.</p>
-      <p class="detail"><a class="small-link" href="https://www.instagram.com/p/DgNehZBIr6F/">3D Walkthrough: Giraffe360&rsquo;s post &nearr;</a></p>
-    </li>
-  </ul>
-  <p class="detail credit">Frames from Giraffe360&rsquo;s public videos.</p>
-  </div>
-</section>
-
-<section class="sec" id="code">
-  <h2>Behind it</h2>
-  <div class="sec-body">
-  <ul class="proof">
-    <li>
-      <p>Our training defaults use my Gaussian pruning and relocation rules (MCMC training, built on Taming 3DGS). I also wrote the CUDA kernels for Analytic-Splatting in our gsplat fork.</p>
-    </li>
-    <li>
-      <p>I made our full 3D pipeline faster: from 2&nbsp;h 30&nbsp;min to 1&nbsp;h 30&nbsp;min, even after new steps were added.</p>
-    </li>
-    <li>
-      <p>I mentored a junior engineer, then led three engineers on a new 3D reconstruction feature. Both are in production.</p>
-      <p class="detail">Next, I want to grow into leading a team.</p>
-    </li>
-  </ul>
-  </div>
-</section>
-
-<section class="sec" id="contact">
-  <h2>Contact</h2>
-  <div class="sec-body">
-  <p class="contact-mail"><a href="mailto:ilya.safronos@gmail.com">ilya.safronos@gmail.com</a></p>
-  <p class="actions">
-    <a class="btn" href="resume.html">Resume</a>
     <a class="btn" href="https://www.linkedin.com/in/ilja-safronovs" rel="me">LinkedIn</a>
     <a class="btn" href="https://github.com/ilyaeis" rel="me">GitHub</a>
   </p>
-  </div>
+</section>
+
+<section class="work" id="work" aria-label="Work">
+  <ul class="grid">
+    <li><a href="https://www.instagram.com/p/DZsNRB8o772/">
+      <img src="assets/work/windows.webp" width="752" height="501" alt="The same window in a splat before and after: a grey blur outside, then trees and a road" decoding="async">
+      <strong>Clear windows and mirrors.</strong> <span>Default in all Giraffe360 Gaussian splat videos since June 2026.</span></a></li>
+    <li><a href="https://www.instagram.com/p/Dd9ODBVIHhE/">
+      <img src="assets/work/looped.webp" width="1080" height="720" alt="Frame of a looped drone video: a bright living room with a wooden floor" decoding="async">
+      <strong>Looped drone video.</strong> <span>My hackathon idea, now a product.</span></a></li>
+    <li><a href="https://www.instagram.com/p/DgaFXZWInQc/">
+      <img src="assets/work/outside.webp" width="1080" height="720" alt="Frame of an outside drone video: a red wooden house with a terrace" decoding="async" loading="lazy">
+      <strong>Outside drone video.</strong> <span>I trained the 3D reconstruction for the Gen5 Camera.</span></a></li>
+    <li><a href="https://www.instagram.com/p/DgNehZBIr6F/">
+      <img src="assets/work/walkthrough.webp" width="1080" height="720" alt="Frame of a 3D Walkthrough: a living room with a view of the dunes and the sea" decoding="async" loading="lazy">
+      <strong>3D Walkthrough.</strong> <span>I improved the reconstruction behind it.</span></a></li>
+  </ul>
+</section>
+
+<section class="more" id="code" aria-label="More work">
+  <p>My Gaussian pruning and relocation rules are our training defaults.</p>
+  <p>I made the full 3D pipeline faster: from 2&nbsp;h 30&nbsp;min to 1&nbsp;h 30&nbsp;min, even after new steps were added.</p>
+  <p>I led three engineers on a new 3D reconstruction feature, now in production. Next, I want to grow into leading a team.</p>
 </section>
 
 </main>
 
 <footer class="foot">
-  <p>With the R&amp;D team at Giraffe360.</p>
+  <p>With the R&amp;D team at Giraffe360. Pictures: frames from Giraffe360&rsquo;s public videos.</p>
 </footer>
 
 <script type="module" src="js/page.js?v=7"></script>

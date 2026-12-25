@@ -64,6 +64,7 @@ h1 { font-size: clamp(2.375rem, 3.2vw + 1.4rem, 4.5rem); line-height: 1.04; lett
 
 .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; border-radius: 4px;
   border: 1px solid var(--fg-2); text-decoration: none; font-weight: 500; }
+@media (max-width: 479px) { .actions { gap: 8px; } .actions .btn { padding: 0 11px; font-size: 0.9375rem; } }
 .btn:hover { border-color: var(--accent); }
 
 /* sections: label rail + body on desktop */
@@ -83,12 +84,6 @@ h3 { font-size: 1.125rem; font-weight: 600; margin: 40px 0 12px; }
 .detail { color: var(--fg-2); font-size: 1rem; line-height: 1.5; margin-top: 10px; text-wrap: pretty; }
 @media (min-width: 700px) { .detail { font-size: 1.0625rem; } }
 
-/* work list */
-.proof { list-style: none; margin: 0; padding: 0; }
-.proof li { padding: 28px 0; border-top: 1px solid var(--line); }
-.proof li:first-child { border-top: 0; padding-top: 0; }
-.proof li > p:first-child { font-size: 1.375rem; line-height: 1.38; letter-spacing: -0.012em; text-wrap: pretty; }
-@media (min-width: 700px) { .proof li > p:first-child { font-size: 1.625rem; } }
 .small-link { color: var(--fg-2); white-space: nowrap; display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; margin: -12px 0; }
 
 /* plain lists */
@@ -96,24 +91,17 @@ h3 { font-size: 1.125rem; font-weight: 600; margin: 40px 0 12px; }
 .plain li { padding: 14px 0; border-top: 1px solid var(--line); }
 .plain li:first-child { border-top: 0; padding-top: 0; }
 
-/* work pictures: frames from Giraffe360's public videos */
-.sec-body.wide { max-width: none; }
-.shots li > p { max-width: var(--measure); }
-.shots li { padding: 48px 0; }
-.shot { margin: 0 0 24px; }
-.shot img { display: block; width: 100%; height: auto; border-radius: 6px; background: var(--bg-2); }
-.pair { display: grid; gap: 8px; }
-@media (min-width: 560px) { .pair { grid-template-columns: 1fr 1fr; } }
-.shots .shot + p { font-size: 1.375rem; line-height: 1.38; letter-spacing: -0.012em; text-wrap: pretty; }
-@media (min-width: 700px) { .shots .shot + p { font-size: 1.625rem; } }
-.credit { margin: 0; }
+/* work: a 2x2 grid. A frame is never shown larger than its own pixels. */
+.grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 32px 24px; }
+@media (min-width: 640px) { .grid { grid-template-columns: 1fr 1fr; gap: 40px 24px; } }
+.grid a { display: block; text-decoration: none; color: var(--fg-2); font-size: 1rem; line-height: 1.45; }
+.grid img { display: block; width: 100%; height: auto; border-radius: 6px; background: var(--bg-2); margin-bottom: 12px; }
+.grid strong { color: var(--fg); font-weight: 500; }
+.grid a:hover strong { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 0.18em; }
+.more { max-width: var(--measure); padding: 56px 0 64px; color: var(--fg-2); font-size: 1rem; }
+.more p + p { margin-top: 10px; }
 
 figcaption { margin-top: 12px; font-size: 0.9375rem; color: var(--fg-2); }
-
-/* contact */
-.contact-mail { font-size: clamp(1.5rem, 1.4vw + 1rem, 2.5rem); font-weight: 600; letter-spacing: -0.025em; word-break: break-word; line-height: 1.2; }
-.contact-mail a { text-decoration-color: var(--accent); display: inline-block; padding: 8px 0; margin: -8px 0; }
-#contact .actions { margin-top: 24px; }
 
 .foot { max-width: var(--wide); margin: 0 auto; padding: 0 var(--gutter); color: var(--fg-2); font-size: 0.9375rem; }
 .foot p { border-top: 1px solid var(--line); padding: 32px 0 48px; }
@@ -121,7 +109,6 @@ figcaption { margin-top: 12px; font-size: 0.9375rem; color: var(--fg-2); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 /* head caption: how it was made */
-.me-how { display: block; }
 
 /* text pages (certificates) */
 .study { padding-top: 24px; padding-bottom: 32px; }

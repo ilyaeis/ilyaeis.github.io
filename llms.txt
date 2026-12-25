@@ -15,7 +15,6 @@
 - [Portfolio](https://ilyaeis.github.io/): one page: his work at Giraffe360 with frames from its public videos. Section anchors:
   - [#work](https://ilyaeis.github.io/#work): the windows and mirrors fix, the looped drone video, the Gen5 outside reconstruction, the 3D Walkthrough, each with a frame and a link to the public post.
   - [#code](https://ilyaeis.github.io/#code): the pruning and relocation rules, the faster pipeline, mentoring and leading three engineers.
-  - [#contact](https://ilyaeis.github.io/#contact): email, resume, LinkedIn, GitHub.
 
 ## Apps
 
