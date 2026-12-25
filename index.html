@@ -44,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
-<link rel="stylesheet" href="css/style.css?v=15">
+<link rel="stylesheet" href="css/style.css?v=16">
 <!-- import map for js/head.js; Spark needs three/addons/ too -->
 <script type="importmap">
 { "imports": {
@@ -63,11 +63,11 @@
     <div class="me-stage" id="me-stage" role="img" aria-label="Ilja's head as a 3D Gaussian splat. Drag to turn it.">
       <img src="assets/head/poster.webp" alt="" width="220" height="220" decoding="async" fetchpriority="low">
     </div>
-    <figcaption><span class="me-switch" role="group" aria-label="Show the head as" hidden><button type="button" data-mode="splat" aria-pressed="true">splat</button> or <button type="button" data-mode="mesh" aria-pressed="false">mesh</button></span></figcaption>
+    <figcaption>Drag my head<br><span class="me-switch" role="group" aria-label="Show the head as" hidden><button type="button" data-mode="splat" aria-pressed="true">splat</button> or <button type="button" data-mode="mesh" aria-pressed="false">mesh</button></span></figcaption>
   </figure>
-  <p><strong>Ilja Safronovs</strong><br>R&amp;D engineer in 3D reconstruction at Giraffe360, Riga, since July 2025.<br>Bachelor&rsquo;s student at Riga Technical University, until 2028.</p>
+  <p><strong>Ilja Safronovs</strong><br>R&amp;D engineer, 3D reconstruction<br>Giraffe360, Riga<br>Bachelor&rsquo;s student until 2028</p>
   <h1>I like solving problems. Right&nbsp;now they are in&nbsp;3D.</h1>
-  <p class="why">I got into Gaussian splatting by luck. The splats looked bad, and that was the problem I was given.</p>
+  <p class="why">Gaussian splatting turns photos of a home into a 3D scene. I got into it by luck: it was the problem I was given.</p>
   <p class="links">
     <a href="resume.html">Resume</a>
     <a href="certificates/">Certificates</a>
@@ -75,12 +75,6 @@
     <a href="https://www.linkedin.com/in/ilja-safronovs" rel="me">LinkedIn</a>
     <a href="https://github.com/ilyaeis" rel="me">GitHub</a>
   </p>
-</section>
-
-<section class="lines" id="code" aria-label="Results">
-  <p>My Gaussian pruning and relocation rules are our training defaults.</p>
-  <p>I made the full 3D pipeline faster: from 2&nbsp;h 30&nbsp;min to 1&nbsp;h 30&nbsp;min, even after new steps were added.</p>
-  <p>I led three engineers on a new 3D reconstruction feature, now in production. Next, I want to grow into leading a team.</p>
 </section>
 
 <section id="work" aria-label="Work">
@@ -99,6 +93,13 @@
       <img src="assets/work/walkthrough.webp" width="1080" height="720" alt="Frame of a 3D Walkthrough: a living room with a view of the dunes and the sea" decoding="async" loading="lazy">
       <strong>3D Walkthrough.</strong> <span>I improved the reconstruction behind it.</span></a></li>
   </ul>
+</section>
+
+<section class="lines" id="code" aria-label="Results">
+  <p><strong>Our full 3D pipeline went from 2&nbsp;h 30&nbsp;min to 1&nbsp;h 30&nbsp;min</strong>, even after new steps were added. A large part of that is my work.</p>
+  <p><strong>I led three engineers</strong> on a new 3D reconstruction feature, now in production.</p>
+  <p><strong>I wrote rules that decide which parts of a 3D scene to keep, move or delete</strong> (Gaussian pruning and relocation). They are on by default in our training.</p>
+  <p>Next, I want to grow into leading a team.</p>
   <p>With the R&amp;D team at Giraffe360. Pictures: frames from Giraffe360&rsquo;s public videos.</p>
 </section>
 

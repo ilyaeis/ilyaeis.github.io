@@ -68,7 +68,7 @@
                 },
                 {"@type": "EducationalOccupationalCredential", "name": "AI Talent Program", "credentialCategory": "certificate", "dateCreated": "2025-07", "url": "https://ilyaeis.github.io/certificates/#ai-talent", "recognizedBy": {"@type": "Organization", "name": "Liepāja Technology Cluster"}},
                 {"@type": "EducationalOccupationalCredential", "name": "Forecasting Economic Processes", "credentialCategory": "certificate", "dateCreated": "2025-06", "url": "https://ilyaeis.github.io/certificates/#forecasting", "recognizedBy": {"@type": "Organization", "name": "Riga Technical University"}},
-                {"@type": "EducationalOccupationalCredential", "name": "Youthpass, Erasmus+", "credentialCategory": "certificate", "dateCreated": "2025-05", "url": "https://ilyaeis.github.io/certificates/#youthpass", "recognizedBy": {"@type": "Organization", "name": "Asociatia CPDIS"}},
+                {"@type": "EducationalOccupationalCredential", "name": "Youthpass, Erasmus+", "credentialCategory": "certificate", "dateCreated": "2025-04", "url": "https://ilyaeis.github.io/certificates/#youthpass", "recognizedBy": {"@type": "Organization", "name": "Asociatia CPDIS"}},
                 {"@type": "EducationalOccupationalCredential", "name": "Google Cybersecurity", "credentialCategory": "certificate", "dateCreated": "2024-10", "url": "https://ilyaeis.github.io/certificates/#google-cybersecurity", "recognizedBy": {"@type": "Organization", "name": "Coursera"}}
             ],
             "knowsAbout": ["3D Gaussian splatting", "3D reconstruction", "structure from motion", "bundle adjustment", "computer vision", "PyTorch", "CUDA", "gsplat", "COLMAP", "Python", "C++", "Rust", "JavaScript"],
@@ -80,7 +80,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
-    <link rel="stylesheet" href="css/style.css?v=15">
+    <link rel="stylesheet" href="css/style.css?v=16">
     <script type="importmap">
     { "imports": {
         "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js",
@@ -121,10 +121,10 @@
           <li><strong>Trained the outside 3D reconstruction for the Gen5 Camera</strong> and improved the reconstruction behind the 3D Walkthrough. <a href="https://www.instagram.com/p/DgaFXZWInQc/">Outside drone video</a>, <a href="https://www.instagram.com/p/DgNehZBIr6F/">3D Walkthrough</a></li>
           <li><strong>Led three engineers on a new 3D reconstruction feature</strong> (October 2026), now in production. Most of the code is mine, from the camera poses (SfM and bundle adjustment) to the training recipe; I reviewed and merged theirs and cut the release. Before that, I mentored a junior engineer; their denser LiDAR depth has been our depth prior since October 2026.</li>
           <li><strong>Looped drone video</strong>, one virtual flight per room. It started as my idea at the February 2026 hackathon. I wrote the camera path and reworked the video pipeline; the look was worked out with the designers. It is a product now. <a href="https://www.instagram.com/p/Dd9ODBVIHhE/">Looped drone video</a></li>
-          <li><strong>Made the full 3D pipeline faster: from 2&nbsp;h 30&nbsp;min to 1&nbsp;h 30&nbsp;min</strong>, even after new steps were added. Training alone got 8.6&nbsp;% faster on an RTX 3090 at the same quality, by dropping a per-step opacity cull. I have cut the pipeline&rsquo;s releases since September 2026.</li>
-          <li><strong>Our training defaults use my Gaussian pruning and relocation rules</strong> (January to July 2026), inside an MCMC training strategy. They build on the team&rsquo;s influence tracking: a Gaussian that adds little to the renders gets pruned or relocated. Together they train 13 to 16&nbsp;% fewer Gaussians at equal or better quality.</li>
+          <li><strong>Our full 3D pipeline went from 2&nbsp;h 30&nbsp;min to 1&nbsp;h 30&nbsp;min</strong>, even after new steps were added. A large part of that is my work. Training alone got 8.6&nbsp;% faster on an RTX 3090 at the same quality, by dropping a per-step opacity cull. I made most of the pipeline&rsquo;s releases from September to November 2026.</li>
+          <li><strong>Our training defaults use my Gaussian pruning and relocation rules</strong> (January to July 2026), inside an MCMC training strategy. They build on the team&rsquo;s influence tracking: a Gaussian that adds little to the renders gets pruned or relocated. In July 2026 tests, one of these rules and two other training changes together gave 13 to 16&nbsp;% fewer Gaussians at equal or better quality.</li>
           <li><strong>Implemented Taming 3DGS (Mallick et al., 2024) and Analytic-Splatting (Liang et al., 2024) from the papers.</strong> For Analytic-Splatting I wrote the CUDA forward and backward kernels in our gsplat fork. We use it for downsampling.</li>
-          <li><strong>Made our Rust/wgpu splat viewer embeddable, so other apps can control it</strong> (May 2026). Built an experiment runner where an AI agent starts and tracks trainings on a local GPU, and an MCP server (Node.js) for our task board.</li>
+          <li><strong>Made our Rust/wgpu splat viewer embeddable, so other apps can control it</strong> (May 2026). Built an experiment runner where an AI agent starts and tracks trainings on a local GPU, and the first version of an MCP server (Node.js) for our task board.</li>
         </ul>
       </div>
       <div class="item">
@@ -134,6 +134,23 @@
       <div class="item">
         <p><strong>Verba</strong>, Amateur Jeweler, self-employed<br>Riga, May 2023 to June 2024</p>
         <p>My first jewelry work.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="part" id="skills">
+    <h2>Skills</h2>
+    <div class="body">
+      <div class="item lines">
+        <p><strong>With people.</strong> Teamwork, problem solving, communication, curiosity, leadership.</p>
+        <p><strong>3D.</strong> Gaussian splatting with gsplat (MCMC, pruning and relocation, custom CUDA kernels), 3D reconstruction, computer vision, structure from motion and bundle adjustment with COLMAP, equirectangular and fisheye camera models, LiDAR depth priors.</p>
+        <p><strong>Machine learning.</strong> PyTorch, deep learning, neural networks, CNNs, GANs, VAEs, transformers.</p>
+        <p><strong>Programming.</strong> Python, C++, CUDA, Rust/wgpu, JavaScript/three.js, Java, SQL, R, Dart/Flutter, algorithms, data structures.</p>
+        <p><strong>Maths and finance.</strong> Statistics, probability, econometrics, time series and economic forecasting, Monte Carlo simulation, numerical analysis, differential equations, financial engineering, financial analysis, data analysis.</p>
+        <p><strong>Tools.</strong> Linux, Docker, Git and GitLab CI, AWS S3, Node.js (MCP servers), high-performance computing, Microsoft Excel.</p>
+        <p><strong>Security.</strong> SIEM, incident response, intrusion detection, risk management.</p>
+        <p><strong>Craft.</strong> Jewelry making, understanding what a customer needs.</p>
+        <p><strong>Languages.</strong> Latvian, English, Russian.</p>
       </div>
     </div>
   </section>
@@ -161,14 +178,14 @@
     <div class="body">
       <div class="item">
         <p><a href="https://ilyaeis.github.io/certificates/#ai-talent">AI Talent Program</a><br>Liepāja Technology Cluster, July 2025</p>
-        <p>84 hours. Python 99&nbsp;%, C++ 97&nbsp;%, maths for AI 95&nbsp;%, AI 63&nbsp;%.</p>
+        <p>84 hours: Python, C++, maths for AI and neural networks.</p>
       </div>
       <div class="item">
         <p><a href="https://ilyaeis.github.io/certificates/#forecasting">Forecasting Economic Processes</a><br>Riga Technical University, June 2025</p>
         <p>160 hours, 6 ECTS, exam grade 8. Regression, ARIMA, GARCH, VAR and ARDL, with the last tasks on a high-performance computing system.</p>
       </div>
       <div class="item">
-        <p><a href="https://ilyaeis.github.io/certificates/#youthpass">Youthpass, Erasmus+</a><br>Asociatia CPDIS, May 2025</p>
+        <p><a href="https://ilyaeis.github.io/certificates/#youthpass">Youthpass, Erasmus+</a><br>Asociatia CPDIS, April 2025</p>
         <p>Five days in Vatra Dornei, Romania, with 28 youth workers from six countries. We made a board game, Deeper into the Forest.</p>
       </div>
       <div class="item">
@@ -178,28 +195,10 @@
     </div>
   </section>
 
-  <section class="part" id="skills">
-    <h2>Skills</h2>
-    <div class="body">
-      <div class="item lines">
-        <p><strong>With people.</strong> Teamwork, problem solving, communication, curiosity, leadership.</p>
-        <p><strong>3D.</strong> Gaussian splatting with gsplat (MCMC, pruning and relocation, custom CUDA kernels), 3D reconstruction, computer vision, structure from motion and bundle adjustment with COLMAP, equirectangular and fisheye camera models, LiDAR depth priors.</p>
-        <p><strong>Machine learning.</strong> PyTorch, deep learning, neural networks, CNNs, GANs, VAEs, transformers.</p>
-        <p><strong>Programming.</strong> Python, C++, CUDA, Rust/wgpu, JavaScript/three.js, Java, SQL, R, Dart/Flutter, algorithms, data structures.</p>
-        <p><strong>Maths and finance.</strong> Statistics, probability, econometrics, time series and economic forecasting, Monte Carlo simulation, numerical analysis, differential equations, financial engineering, financial analysis, data analysis.</p>
-        <p><strong>Tools.</strong> Linux, Docker, Git and GitLab CI, AWS S3, Node.js (MCP servers), high-performance computing, Microsoft Excel.</p>
-        <p><strong>Security.</strong> SIEM, incident response, intrusion detection, risk management.</p>
-        <p><strong>Craft.</strong> Jewelry making, understanding what a customer needs.</p>
-        <p><strong>Languages.</strong> Latvian, English, Russian.</p>
-      </div>
-    </div>
-  </section>
-
   <section class="part" id="code">
     <h2>Code</h2>
     <div class="body">
       <p>Side projects and coursework are on <a href="https://github.com/ilyaeis">github.com/ilyaeis</a> (C++, Python, JavaScript).</p>
-      <p>With the R&amp;D team at Giraffe360. Methods build on Taming 3DGS (Mallick et al., 2024) and Analytic-Splatting (Liang et al., 2024).</p>
     </div>
   </section>
 </main>

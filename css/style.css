@@ -59,8 +59,7 @@ p > a, li > a, .links a { display: inline-block; padding: 10px 0; margin: -10px 
 .grid a:hover strong { text-decoration: underline; text-underline-offset: 0.2em; }
 .grid img { margin-bottom: 12px; }
 .lines, .note { max-width: 40rem; }
-.hero + .lines { margin-top: 24px; }
-.note { margin-top: 64px; }
+.note { margin-top: 40px; }
 .note + .grid { margin-top: 24px; }
 .lines p + p { margin-top: 12px; }
 

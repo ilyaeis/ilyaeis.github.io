@@ -34,10 +34,10 @@
         "Trained the outside 3D reconstruction for the Gen5 Camera and improved the reconstruction behind the 3D Walkthrough. Outside drone video: https://www.instagram.com/p/DgaFXZWInQc/, 3D Walkthrough: https://www.instagram.com/p/DgNehZBIr6F/",
         "Led three engineers on a new 3D reconstruction feature (October 2026), now in production. Most of the code is mine, from the camera poses (SfM and bundle adjustment) to the training recipe; I reviewed and merged theirs and cut the release. Before that, I mentored a junior engineer; their denser LiDAR depth has been our depth prior since October 2026.",
         "Looped drone video, one virtual flight per room. It started as my idea at the February 2026 hackathon. I wrote the camera path and reworked the video pipeline; the look was worked out with the designers. It is a product now. Looped drone video: https://www.instagram.com/p/Dd9ODBVIHhE/",
-        "Made the full 3D pipeline faster: from 2 h 30 min to 1 h 30 min, even after new steps were added. Training alone got 8.6 % faster on an RTX 3090 at the same quality, by dropping a per-step opacity cull. I have cut the pipeline's releases since September 2026.",
-        "Our training defaults use my Gaussian pruning and relocation rules (January to July 2026), inside an MCMC training strategy. They build on the team's influence tracking: a Gaussian that adds little to the renders gets pruned or relocated. Together they train 13 to 16 % fewer Gaussians at equal or better quality.",
+        "Our full 3D pipeline went from 2 h 30 min to 1 h 30 min, even after new steps were added. A large part of that is my work. Training alone got 8.6 % faster on an RTX 3090 at the same quality, by dropping a per-step opacity cull. I made most of the pipeline's releases from September to November 2026.",
+        "Our training defaults use my Gaussian pruning and relocation rules (January to July 2026), inside an MCMC training strategy. They build on the team's influence tracking: a Gaussian that adds little to the renders gets pruned or relocated. In July 2026 tests, one of these rules and two other training changes together gave 13 to 16 % fewer Gaussians at equal or better quality.",
         "Implemented Taming 3DGS (Mallick et al., 2024) and Analytic-Splatting (Liang et al., 2024) from the papers. For Analytic-Splatting I wrote the CUDA forward and backward kernels in our gsplat fork. We use it for downsampling.",
-        "Made our Rust/wgpu splat viewer embeddable, so other apps can control it (May 2026). Built an experiment runner where an AI agent starts and tracks trainings on a local GPU, and an MCP server (Node.js) for our task board."
+        "Made our Rust/wgpu splat viewer embeddable, so other apps can control it (May 2026). Built an experiment runner where an AI agent starts and tracks trainings on a local GPU, and the first version of an MCP server (Node.js) for our task board."
       ]
     },
     {
@@ -54,62 +54,6 @@
       "location": "Riga",
       "endDate": "2024-06",
       "summary": "My first jewelry work."
-    }
-  ],
-  "education": [
-    {
-      "institution": "Riga Technical University",
-      "area": "Financial Engineering",
-      "startDate": "2024-09",
-      "endDate": "2028-06",
-      "courses": [
-        "Probability, statistics, stochastic analysis, Monte Carlo methods, econometrics, numerical analysis, differential equations, algorithms, data structures, databases."
-      ],
-      "studyType": "Professional Bachelor"
-    },
-    {
-      "institution": "AI Talent Program",
-      "area": "Ponder",
-      "startDate": "2024-10",
-      "endDate": "2025-07",
-      "courses": [
-        "84 hours of Python, C++, maths and AI, with mentors from industry: neural networks, CNNs, GANs, VAEs, transformers. That is how I got to Giraffe360. Certificate: https://ilyaeis.github.io/certificates/#ai-talent"
-      ]
-    },
-    {
-      "institution": "Riga State Classical Gymnasium",
-      "area": "programming and mathematics track",
-      "startDate": "2021-09",
-      "endDate": "2024-06",
-      "courses": [
-        "State mathematics olympiads. Small Mathematics University (University of Latvia)."
-      ]
-    }
-  ],
-  "certificates": [
-    {
-      "name": "AI Talent Program",
-      "date": "2025-07",
-      "issuer": "Liepāja Technology Cluster",
-      "url": "https://ilyaeis.github.io/certificates/#ai-talent"
-    },
-    {
-      "name": "Forecasting Economic Processes",
-      "date": "2025-06",
-      "issuer": "Riga Technical University",
-      "url": "https://ilyaeis.github.io/certificates/#forecasting"
-    },
-    {
-      "name": "Youthpass, Erasmus+",
-      "date": "2025-05",
-      "issuer": "Asociatia CPDIS",
-      "url": "https://ilyaeis.github.io/certificates/#youthpass"
-    },
-    {
-      "name": "Google Cybersecurity",
-      "date": "2024-10",
-      "issuer": "Coursera",
-      "url": "https://ilyaeis.github.io/certificates/#google-cybersecurity"
     }
   ],
   "skills": [
@@ -204,6 +148,62 @@
         "jewelry making",
         "understanding what a customer needs"
       ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Riga Technical University",
+      "area": "Financial Engineering",
+      "startDate": "2024-09",
+      "endDate": "2028-06",
+      "courses": [
+        "Probability, statistics, stochastic analysis, Monte Carlo methods, econometrics, numerical analysis, differential equations, algorithms, data structures, databases."
+      ],
+      "studyType": "Professional Bachelor"
+    },
+    {
+      "institution": "AI Talent Program",
+      "area": "Ponder",
+      "startDate": "2024-10",
+      "endDate": "2025-07",
+      "courses": [
+        "84 hours of Python, C++, maths and AI, with mentors from industry: neural networks, CNNs, GANs, VAEs, transformers. That is how I got to Giraffe360. Certificate: https://ilyaeis.github.io/certificates/#ai-talent"
+      ]
+    },
+    {
+      "institution": "Riga State Classical Gymnasium",
+      "area": "programming and mathematics track",
+      "startDate": "2021-09",
+      "endDate": "2024-06",
+      "courses": [
+        "State mathematics olympiads. Small Mathematics University (University of Latvia)."
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "AI Talent Program",
+      "date": "2025-07",
+      "issuer": "Liepāja Technology Cluster",
+      "url": "https://ilyaeis.github.io/certificates/#ai-talent"
+    },
+    {
+      "name": "Forecasting Economic Processes",
+      "date": "2025-06",
+      "issuer": "Riga Technical University",
+      "url": "https://ilyaeis.github.io/certificates/#forecasting"
+    },
+    {
+      "name": "Youthpass, Erasmus+",
+      "date": "2025-04",
+      "issuer": "Asociatia CPDIS",
+      "url": "https://ilyaeis.github.io/certificates/#youthpass"
+    },
+    {
+      "name": "Google Cybersecurity",
+      "date": "2024-10",
+      "issuer": "Coursera",
+      "url": "https://ilyaeis.github.io/certificates/#google-cybersecurity"
     }
   ],
   "languages": [
