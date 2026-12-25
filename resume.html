@@ -6,7 +6,7 @@
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
     <title>Ilja Safronovs, resume: R&amp;D engineer, 3D reconstruction</title>
-    <meta name="description" content="Resume of Ilja Safronovs, R&amp;D engineer at Giraffe360 in Riga. 3D Gaussian splatting from sparse 360° panoramas and LiDAR depth (PyTorch, CUDA, COLMAP); he fixes what looks wrong in the 3D videos.">
+    <meta name="description" content="Resume of Ilja Safronovs, R&amp;D engineer at Giraffe360 in Riga. He develops algorithms for 3D Gaussian splatting from 360° panoramas and LiDAR (PyTorch, CUDA, COLMAP).">
     <meta name="author" content="Ilja Safronovs">
     <meta name="theme-color" content="#ffffff">
     <meta name="color-scheme" content="light">
@@ -20,7 +20,7 @@
     <meta property="og:type" content="profile">
     <meta property="og:url" content="https://ilyaeis.github.io/resume.html">
     <meta property="og:title" content="Ilja Safronovs, resume: R&amp;D engineer, 3D reconstruction">
-    <meta property="og:description" content="R&amp;D engineer at Giraffe360 in Riga. 3D Gaussian splatting from sparse 360° panoramas and LiDAR depth (PyTorch, CUDA, COLMAP); he fixes what looks wrong in the 3D videos.">
+    <meta property="og:description" content="R&amp;D engineer at Giraffe360 in Riga. He develops algorithms for 3D Gaussian splatting from 360° panoramas and LiDAR (PyTorch, CUDA, COLMAP).">
     <meta property="og:image" content="https://ilyaeis.github.io/assets/og-image.png?v=8">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -109,7 +109,7 @@
     <a href="https://github.com/ilyaeis" rel="me"><span class="screen">GitHub</span><span class="print">github.com/ilyaeis</span></a>
     <a class="print" href="https://ilyaeis.github.io/">ilyaeis.github.io</a>
   </p>
-  <p>I am a life-long student. I enjoy learning, solving problems and exploring. At Giraffe360 I work on Gaussian splatting: our pipeline takes 360° panoramas, fisheye images and LiDAR scans of a home and turns them into a 3D scene, and that scene into video. I write PyTorch and CUDA, read new papers, and do a lot of the R in R&amp;D. I also study financial engineering, because I wanted to learn much more about maths and finance.</p>
+  <p>I am a life-long student. I enjoy learning, solving problems and exploring. At Giraffe360 I work on Gaussian splatting: our pipeline takes 360° panoramas, fisheye images and LiDAR scans of a home and turns them into a 3D scene, and that scene into video. I develop algorithms in PyTorch and CUDA and read new papers. I also study financial engineering, to learn more mathematics and finance.</p>
 
   <section class="part" id="experience">
     <h2>Experience</h2>
@@ -117,13 +117,13 @@
       <div class="item">
         <p><strong>Giraffe360</strong>, Junior Software Engineer in the R&amp;D team<br>Riga, July 2025 to present</p>
         <ul>
-          <li><strong>Fixed blurry windows, outdoor views and mirrors in our 3D videos.</strong> I found the cause and changed our training code until the haze and floaters were gone. Builds on the team&rsquo;s earlier window masks. Default in all Giraffe360 Gaussian splat videos since June 2026. <a href="https://www.instagram.com/p/DZsNRB8o772/">Before and after</a></li>
-          <li><strong>Led the outside 3D reconstruction for the Gen5 Camera, with three engineers</strong> (October 2026), now in production. I ran the communication between the engineers, from understanding the product to building it and getting it ready for production; my team lead helped. Most of the code is mine, from the camera poses (SfM and bundle adjustment) to the training recipe; I reviewed and merged theirs and cut the release. <a href="https://www.instagram.com/p/DgaFXZWInQc/">Outside drone video</a></li>
-          <li><strong>Improved the reconstruction behind the 3D Walkthrough.</strong> Before the outside project, I also mentored a junior engineer; their denser LiDAR depth has been our depth prior since October 2026. <a href="https://www.instagram.com/p/DgNehZBIr6F/">3D Walkthrough</a></li>
-          <li><strong>Looped drone video</strong>, one virtual flight per room. It started as my idea at the February 2026 hackathon. I wrote the camera path and reworked the video pipeline; the look was worked out with the designers. It is a product now. <a href="https://www.instagram.com/p/Dd9ODBVIHhE/">Looped drone video</a></li>
-          <li><strong>Our full 3D pipeline went from 2&nbsp;h&nbsp;30&nbsp;min to 1&nbsp;h&nbsp;30&nbsp;min</strong>, even after new steps were added. A large part of that is my work. Training alone got 8.6&nbsp;% faster on an RTX 3090 at the same quality, by dropping a per-step opacity cull. I made most of the pipeline&rsquo;s releases from September to November 2026.</li>
-          <li><strong>Our training defaults use my Gaussian pruning and relocation rules</strong> (January to July 2026), inside an MCMC training strategy. They build on the team&rsquo;s influence tracking: a Gaussian that adds little to the renders gets pruned or relocated. In July 2026 tests, one of these rules and two other training changes together gave 13 to 16&nbsp;% fewer Gaussians at equal or better quality.</li>
-          <li><strong>Implemented Taming 3DGS (Mallick et al., 2024) and Analytic-Splatting (Liang et al., 2024) from the papers.</strong> For Analytic-Splatting I wrote the CUDA forward and backward kernels in our gsplat fork. We use it for downsampling.</li>
+          <li><strong>Fixed blurry windows, outdoor views and mirrors in our 3D videos.</strong> I found the cause and fixed it in our training code. It builds on the team&rsquo;s earlier window masks. It has been the default in all Giraffe360 Gaussian splat videos since June 2026. <a href="https://www.instagram.com/p/DZsNRB8o772/">Before and after</a></li>
+          <li><strong>Led three engineers on outside 3D reconstruction for the Gen5 Camera</strong>, for both the 3D Walkthrough and videos (October 2026). It is in production. I coordinated the work from understanding the product to production, with help from my team lead. I wrote most of the code, from the camera poses (structure from motion and bundle adjustment) to the training, reviewed and merged the other engineers&rsquo; code, and made the release. <a href="https://www.instagram.com/p/DgaFXZWInQc/">Outside drone video</a></li>
+          <li><strong>Improved the reconstruction behind the 3D Walkthrough</strong> and mentored a junior engineer. Our training has used their denser LiDAR depth since October 2026. <a href="https://www.instagram.com/p/DgNehZBIr6F/">3D Walkthrough</a></li>
+          <li><strong>Built the looped drone video</strong>, one virtual flight per room. I suggested the idea at the February 2026 hackathon and it was approved. I worked with designers, product, front-end and back-end, and implemented the camera path and the video pipeline. It is a product now. <a href="https://www.instagram.com/p/Dd9ODBVIHhE/">Looped drone video</a></li>
+          <li><strong>Optimized the training of our 3D reconstruction.</strong> Our full pipeline went from 2&nbsp;h&nbsp;30&nbsp;min to 1&nbsp;h&nbsp;30&nbsp;min. One of my changes made training 8.6&nbsp;% faster on an RTX 3090 at the same quality. I made most of the pipeline&rsquo;s releases from September to November 2026.</li>
+          <li><strong>Constant research on how to improve Gaussian splatting.</strong> I read new papers, try ideas in our training and test what works and what does not. Results so far include a strategy for pruning and relocating Gaussians, built on the team&rsquo;s earlier work, and regularizers that improve the quality of the reconstruction. In July 2026 tests, one part of the strategy and two other training changes together gave 13 to 16&nbsp;% fewer Gaussians at equal or better quality.</li>
+          <li><strong>Implemented Taming 3DGS (Mallick et al., 2024) and Analytic-Splatting (Liang et al., 2024) from the papers.</strong> For Analytic-Splatting I wrote the CUDA forward and backward kernels in our gsplat fork. We use Analytic-Splatting for downsampling.</li>
           <li><strong>Made our Rust/wgpu splat viewer embeddable, so other apps can control it</strong> (May 2026). Built an experiment runner where an AI agent starts and tracks trainings on a local GPU, and the first version of an MCP server (Node.js) for our task board.</li>
         </ul>
       </div>
@@ -133,7 +133,7 @@
       </div>
       <div class="item">
         <p><strong>Verba</strong>, Amateur Jeweler, self-employed<br>Riga, May 2023 to June 2024</p>
-        <p>My first jewelry work.</p>
+        <p>Started making jewelry.</p>
       </div>
     </div>
   </section>
@@ -142,14 +142,14 @@
     <h2>Skills</h2>
     <div class="body">
       <div class="lines">
-        <p><strong>With people.</strong> Teamwork, problem solving, communication, curiosity, leadership.</p>
+        <p><strong>With people.</strong> Teamwork, problem solving, communication, curiosity, leadership, product development.</p>
         <p><strong>3D.</strong> Gaussian splatting with gsplat (MCMC, pruning and relocation, custom CUDA kernels), 3D reconstruction, computer vision, structure from motion and bundle adjustment with COLMAP, equirectangular and fisheye camera models, LiDAR depth priors.</p>
         <p><strong>Machine learning.</strong> PyTorch, deep learning, neural networks, CNNs, GANs, VAEs, transformers.</p>
         <p><strong>Programming.</strong> Python, C++, CUDA, Rust/wgpu, JavaScript/three.js, Java, SQL, R, Dart/Flutter, algorithms, data structures.</p>
-        <p><strong>Maths and finance.</strong> Statistics, probability, econometrics, time series and economic forecasting, Monte Carlo simulation, numerical analysis, differential equations, financial engineering, financial analysis, data analysis.</p>
+        <p><strong>Mathematics and finance.</strong> Statistics, probability, econometrics, time series and economic forecasting, Monte Carlo simulation, numerical analysis, differential equations, financial engineering, financial analysis, data analysis.</p>
         <p><strong>Tools.</strong> Linux, Docker, Git and GitLab CI, AWS S3, Node.js (MCP servers), high-performance computing, Microsoft Excel.</p>
         <p><strong>Security.</strong> SIEM, incident response, intrusion detection, risk management.</p>
-        <p><strong>Craft.</strong> Jewelry making, understanding what a customer needs.</p>
+        <p><strong>Craft.</strong> Jewelry making, work with customers.</p>
         <p><strong>Languages.</strong> Latvian, English, Russian.</p>
       </div>
     </div>
@@ -164,11 +164,11 @@
       </div>
       <div class="item">
         <p><strong>AI Talent Program</strong>, Ponder<br>October 2024 to July 2025</p>
-        <p>84 hours of Python, C++, maths and AI, with mentors from industry: neural networks, CNNs, GANs, VAEs, transformers. That is how I got to Giraffe360. <a href="https://ilyaeis.github.io/certificates/#ai-talent">Certificate</a></p>
+        <p>84 hours of Python, C++, mathematics and AI, with mentors from industry: neural networks, CNNs, GANs, VAEs, transformers. It led to my job at Giraffe360. <a href="https://ilyaeis.github.io/certificates/#ai-talent">Certificate</a></p>
       </div>
       <div class="item">
         <p><strong>Riga State Classical Gymnasium</strong>, programming and mathematics track<br>2021 to 2024</p>
-        <p>State mathematics olympiads. Small Mathematics University (University of Latvia).</p>
+        <p>Took part in state mathematics olympiads and the Small Mathematics University (University of Latvia).</p>
       </div>
     </div>
   </section>
@@ -178,7 +178,7 @@
     <div class="body">
       <div class="item">
         <p><a href="https://ilyaeis.github.io/certificates/#ai-talent">AI Talent Program</a><br>Liepāja Technology Cluster, July 2025</p>
-        <p>84 hours: Python, C++, maths for AI and neural networks.</p>
+        <p>84 hours: Python, C++, mathematics for AI and neural networks.</p>
       </div>
       <div class="item">
         <p><a href="https://ilyaeis.github.io/certificates/#forecasting">Forecasting Economic Processes</a><br>Riga Technical University, June 2025</p>

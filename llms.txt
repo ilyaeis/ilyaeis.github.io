@@ -1,6 +1,6 @@
 # Ilja Safronovs
 
-> R&D engineer at Giraffe360 in Riga, Latvia. Works on 3D Gaussian splatting from sparse 360° panoramas and LiDAR depth: camera poses with COLMAP (structure from motion, bundle adjustment), training with gsplat (MCMC), PyTorch and CUDA. In production: a fix for blurry windows, outdoor views and mirrors in all Giraffe360 Gaussian splat videos since June 2026, a large part of the work that took the full 3D pipeline from 2 h 30 min to 1 h 30 min, even after new steps were added, his Gaussian pruning and relocation rules (the training defaults) and the looped drone video. He mentored a junior engineer, then led three engineers on the outside 3D reconstruction (outside drone video) for the Gen5 Camera, with help from his team lead; it is in production. He also built an experiment runner driven by an AI agent and the first version of an MCP server for the team task board. At Giraffe360 since July 2025; studies Financial Engineering at Riga Technical University (bachelor's, until 2028). resume.md below is the full text.
+> R&D engineer at Giraffe360 in Riga, Latvia. Works on 3D Gaussian splatting from sparse 360° panoramas and LiDAR depth: camera poses with COLMAP (structure from motion, bundle adjustment), training with gsplat (MCMC), PyTorch and CUDA. In production: a fix for blurry windows, outdoor views and mirrors in all Giraffe360 Gaussian splat videos since June 2026, and the looped drone video, which he suggested and built with designers, product, front-end and back-end. He optimized the training of the 3D reconstruction (the full pipeline went from 2 h 30 min to 1 h 30 min) and does constant research on how to improve Gaussian splatting: new papers, trial and error, training strategies, regularizers. He mentored a junior engineer, then led three engineers on outside 3D reconstruction for the Gen5 Camera (3D Walkthrough and videos), with help from his team lead; it is in production. He also built an experiment runner driven by an AI agent and the first version of an MCP server for the team task board. At Giraffe360 since July 2025; studies Financial Engineering at Riga Technical University (bachelor's, until 2028). The full text is in resume.md.
 
 ## Resume
 
@@ -15,7 +15,7 @@
 
 - [Portfolio](https://ilyaeis.github.io/): one page: his work at Giraffe360 with frames from its public videos. Section anchors:
   - [#work](https://ilyaeis.github.io/#work): the windows and mirrors fix, the looped drone video, the Gen5 outside reconstruction, the 3D Walkthrough, each with a frame and a link to the public post.
-  - [#code](https://ilyaeis.github.io/#code): the pruning and relocation rules, the faster pipeline, leading three engineers on the outside drone video.
+  - [#code](https://ilyaeis.github.io/#code): the training algorithms, the faster training, leading three engineers on outside reconstruction.
 
 ## Apps
 
