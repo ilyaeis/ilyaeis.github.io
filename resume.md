@@ -31,15 +31,9 @@ C++, Python, maths and AI, with mentors from industry. That is how I got the Gir
 **Riga State Classical Gymnasium**, programming and mathematics track.
 State mathematics olympiads. Small Mathematics University (University of Latvia).
 
-## Projects
+## Code
 
-- **Portfolio site** (2026): [ilyaeis.github.io](https://ilyaeis.github.io/#flat). A live Gaussian splat of a flat that I trained with gsplat on public Zip-NeRF photos, 18 minutes on one RTX 3090.
-- [**sort_visualization**](https://github.com/ilyaeis/sort_visualization) (2022, C++/SFML): 16 sorting algorithms animated as columns, points, circles, spirals and pyramids. The same C++ runs [in the browser](https://ilyaeis.github.io/apps/sorting/), compiled to WebAssembly.
-- [**Coding-agent harness**](https://github.com/ilyaeis/claude-harness) (own time): one master session plans and checks the work; workers run in their own git worktrees.
-- [**monte-carlo-finance**](https://github.com/ilyaeis/monte-carlo-finance) (2026, Python): option pricing with variance reduction, GARCH volatility, VaR backtests with the Kupiec test, efficient frontier, CAPM. From RTU coursework.
-- [**projects_with_NEAT**](https://github.com/ilyaeis/projects_with_NEAT) (2025, Python): NEAT agents that learn Flappy Bird and Pong.
-- Also: [load-balancing-experiments](https://github.com/ilyaeis/load-balancing-experiments) (2026, Python, RTU networks course: DNS, queueing, consistent hashing), [crypto-quant-lab](https://github.com/ilyaeis/crypto-quant-lab) (2026, Python, trading-rule backtests), flow (2026, Dart/Flutter, private: offline workout tracker with golden-image tests in CI), [RTU_program_parser](https://github.com/ilyaeis/RTU_program_parser) (2025, Python, with Aleksejs Peņkovs: finds extra RTU lectures that fit your schedule).
-- Older: [Snake with a maze generator](https://github.com/ilyaeis/Snake_plus_Maze_Path_algorithm_gen_2) (Pygame, 2024), [bezier-curve-js](https://github.com/ilyaeis/bezier-curve-js) (2023).
+Side projects and coursework are on GitHub: [github.com/ilyaeis](https://github.com/ilyaeis) (C++, Python, JavaScript).
 
 ## Skills
 
