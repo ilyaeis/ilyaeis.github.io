@@ -33,7 +33,6 @@ State mathematics olympiads. Small Mathematics University (University of Latvia)
 
 ## Projects
 
-- **Room splats from few photos** (2026): [ilyaeis.github.io/few-photo](https://ilyaeis.github.io/few-photo/). Splats of public Zip-NeRF rooms from 6 to 12 photos: six pose models compared under one gsplat recipe; generated views from Stable Virtual Camera add 1.3 to 1.7 dB at 6 photos. My path planner for the camera lifts the worst frame from 0 to 63 % coverage in the london room.
 - **Portfolio site** (2026): [ilyaeis.github.io](https://ilyaeis.github.io/#flat). A live Gaussian splat of a flat that I trained with gsplat on public Zip-NeRF photos, 18 minutes on one RTX 3090.
 - [**sort_visualization**](https://github.com/ilyaeis/sort_visualization) (2022, C++/SFML): 16 sorting algorithms animated as columns, points, circles, spirals and pyramids. The same C++ runs [in the browser](https://ilyaeis.github.io/apps/sorting/), compiled to WebAssembly.
 - [**Coding-agent harness**](https://github.com/ilyaeis/claude-harness) (own time): one master session plans and checks the work; workers run in their own git worktrees.
