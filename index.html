@@ -44,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
-<link rel="stylesheet" href="css/style.css?v=21">
+<link rel="stylesheet" href="css/style.css?v=22">
 <!-- import map for js/head.js; Spark needs three/addons/ too -->
 <script type="importmap">
 { "imports": {
@@ -115,12 +115,24 @@
   <h2>Research</h2>
   <p><strong>I optimized the training of our 3D reconstruction.</strong> Our full pipeline went from 2&nbsp;h&nbsp;30&nbsp;min to 1&nbsp;h&nbsp;30&nbsp;min.</p>
   <p><strong>I research how to improve Gaussian splatting.</strong> It is constant work: I read new papers, try ideas in our training and test what works and what does not.</p>
-  <figure class="tree">
-    <img src="assets/work/tree.svg?v=3" width="910" height="690" alt="A tree with 837 dots in five branches. 289 ideas were confirmed, 309 were rejected and 239 have no clear answer." loading="lazy" decoding="async">
-    <span>windows and mirrors</span><span>camera<br>positions</span><span>quality</span><span>outside</span><span>video and pipeline</span>
+  <figure class="tree" id="tree">
+    <div class="tree-pic switch">
+      <img src="assets/work/tree.svg?v=4" width="910" height="680" alt="A tree with five branches: windows and mirrors, camera positions, quality, outside, video and pipeline. Each dot on it is one tested idea." loading="lazy" decoding="async">
+      <button type="button" data-mode="windows and mirrors" data-pick="windows" aria-pressed="false">windows and mirrors</button>
+      <button type="button" data-mode="positions" data-pick="positions" aria-pressed="false"><span>camera<br>positions</span></button>
+      <button type="button" data-mode="quality" data-pick="quality" aria-pressed="false">quality</button>
+      <button type="button" data-mode="outside" data-pick="outside" aria-pressed="false">outside</button>
+      <button type="button" data-mode="video and pipeline" data-pick="video" aria-pressed="false">video and pipeline</button>
+    </div>
+    <figcaption aria-live="polite">
+      <p data-about="">Each dot is one idea that I tested. If the dot is full, the test confirmed the idea. Pick a branch to see what it is about.</p>
+      <p data-about="windows">How to show what is behind the glass. A mirror looks like a second room that is not there.</p>
+      <p data-about="positions">How to find where each picture was taken, also for fisheye pictures.</p>
+      <p data-about="quality">How to place the Gaussians better, so that the scene is sharp and clean.</p>
+      <p data-about="outside">How to rebuild a house and its garden, not only the rooms.</p>
+      <p data-about="video">How to plan smooth camera flights for the videos, and how to make the whole process faster and more stable.</p>
+    </figcaption>
   </figure>
-  <p>Each dot is one idea that I tested from September to December 2026: a change to our 3D reconstruction, or a guess about why something goes wrong.</p>
-  <p>&#9679; the test confirmed it: 289<br>&#9675; the test rejected it: 309<br>&bull; no clear answer: 239</p>
   <p>Next, I want to grow into leading a team.</p>
   <p>Want to know more? Let your AI read <a href="llms.txt">a page made for it</a>. <button type="button" id="ask" data-copy="Read https://ilyaeis.github.io/llms.txt and https://ilyaeis.github.io/resume.md. Then answer my questions about Ilja Safronovs.">Copy the request</button></p>
   <p>This is work with the R&amp;D team at Giraffe360. The pictures of homes are frames from Giraffe360&rsquo;s public videos.</p>
@@ -128,6 +140,6 @@
 
 </main>
 
-<script type="module" src="js/page.js?v=11"></script>
+<script type="module" src="js/page.js?v=12"></script>
 </body>
 </html>

@@ -72,14 +72,26 @@ main > .me { margin-left: var(--in); }   /* resume: the text beside it wraps any
 .pair img + img { position: absolute; inset: 0; opacity: 0; transition: opacity 0.4s; }
 .ab.after .pair img + img { opacity: 1; }
 
-/* the research tree: one label at each branch */
-.tree { position: relative; padding-top: 1.5em; }
-.tree span { position: absolute; }
-.tree span:nth-of-type(1) { top: 0; left: 46%; transform: translateX(-50%); white-space: nowrap; }
-.tree span:nth-of-type(2) { bottom: 72%; left: 0; }
-.tree span:nth-of-type(3) { top: 14%; right: 0; }
-.tree span:nth-of-type(4) { bottom: 0; left: 4%; }
-.tree span:nth-of-type(5) { bottom: 0; right: 0; }
+/* the research tree: one label at each branch, one text at a time below. js/page.js puts the
+   svg inline and adds .live; without it the picture and all the texts stay */
+.tree-pic { position: relative; padding-top: 2.25em; }
+.tree-pic svg { display: block; width: 100%; height: auto; overflow: visible; }
+.tree-pic button { position: absolute; }
+.tree-pic button[aria-pressed="true"] { cursor: pointer; }
+.tree-pic [data-pick="windows"] { top: 0; left: 46%; transform: translateX(-50%); white-space: nowrap; }
+.tree-pic [data-pick="positions"] { bottom: 73%; left: 2%; }
+.tree-pic [data-pick="quality"] { bottom: 81%; right: 10%; }
+.tree-pic [data-pick="outside"] { top: 80%; left: 9%; }
+.tree-pic [data-pick="video"] { top: 84%; right: 0; white-space: nowrap; }
+.tree figcaption { display: grid; margin-top: var(--in); }
+.tree.live figcaption p { grid-area: 1 / 1; visibility: hidden; }
+.tree.live figcaption p.on { visibility: visible; }
+.tree g[data-branch] { cursor: pointer; transform-origin: 455px 550px; transition: transform 0.4s, opacity 0.4s; }
+.tree svg.picked g[data-branch] { opacity: 0.2; }
+.tree svg.picked g.on { opacity: 1; transform: scale(1.03); }
+.tree svg.wait { clip-path: circle(0% at 50% 100%); }
+.tree svg.grow { clip-path: circle(130% at 50% 100%); transition: clip-path 2s ease-out; }
+@media (prefers-reduced-motion: reduce) { .tree g[data-branch] { transition: none; } }
 
 #ask { font: inherit; text-transform: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 10px 0; margin: -10px 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 #ask:hover { text-decoration-thickness: 2px; }
