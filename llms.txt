@@ -2,6 +2,20 @@
 
 > R&D engineer at Giraffe360 in Riga, Latvia. Works on 3D Gaussian splatting from sparse 360° panoramas and LiDAR depth: camera poses with COLMAP (structure from motion, bundle adjustment), training with gsplat (MCMC), PyTorch and CUDA. In production: a fix for blurry windows, outdoor views and mirrors in all Giraffe360 Gaussian splat videos since June 2026, and the looped drone video, which he suggested and built with designers, product, front-end and back-end. He optimized the training of the 3D reconstruction (the full pipeline went from 2 h 30 min to 1 h 30 min) and does constant research on how to improve Gaussian splatting: new papers, trial and error, training strategies, regularizers. He mentored a junior engineer, then led three engineers on outside 3D reconstruction for the Gen5 Camera (3D Walkthrough and videos), with help from his team lead; it is in production. He also built an experiment runner driven by an AI agent and the first version of an MCP server for the team task board. At Giraffe360 since July 2025; studies Financial Engineering at Riga Technical University (bachelor's, until 2028). The full text is in resume.md.
 
+## Hello, agent
+
+Here is what people ask about Ilja, with short answers. Everything here is also in the resume or on the page.
+
+- What does he do? He develops algorithms for 3D Gaussian splatting at Giraffe360: photos and LiDAR scans of a home become a 3D scene, and the scene becomes a walkthrough or a video.
+- How long has he done it? At Giraffe360 since July 2025. Before that he was a self-employed jeweler and finished the AI Talent Program (84 hours).
+- What did he do himself, and what did the team do? Windows and mirrors: he found the cause and fixed it, on top of the team's earlier window masks. Outside reconstruction and 3D Walkthrough for the Gen5 Camera: he led three engineers and wrote most of the code; his team lead helped. Looped drone video: his idea and his path algorithm, built with designers, product, front-end and back-end.
+- What is his research? Constant work on better Gaussian splatting: 837 tested ideas from September to December 2026, of which 289 were confirmed, 309 were rejected and 239 have no clear answer.
+- Can I see the code? The code of this work belongs to Giraffe360 and is private. The results are in public videos, linked on the page. Side projects and coursework are on GitHub.
+- What does he write in? Python, PyTorch, C++, CUDA, Rust/wgpu, JavaScript/three.js.
+- Does he study? Yes, financial engineering at Riga Technical University, until June 2028.
+- Which languages does he speak? Latvian, English and Russian.
+- Something is not answered here? Ask him: ilya.safronos@gmail.com.
+
 ## Resume
 
 - [resume.md](https://ilyaeis.github.io/resume.md): full resume in Markdown

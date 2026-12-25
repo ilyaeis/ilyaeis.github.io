@@ -62,3 +62,9 @@ if (ab) {
 // The looped drone drawing.
 const plan = document.getElementById('loop-plan');
 if (plan) import('./loop.js?v=1').then(m => m.mountLoop(plan, document.getElementById('loop-view')));
+
+// Copies a request that the visitor can paste into any AI chat.
+const ask = document.getElementById('ask');
+if (ask) ask.addEventListener('click', () => navigator.clipboard.writeText(ask.dataset.copy)
+    .then(() => { ask.textContent = 'Copied, paste it into a chat'; })
+    .catch(() => { prompt('Copy this:', ask.dataset.copy); }));

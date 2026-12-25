@@ -81,6 +81,9 @@ main > .me { margin-left: var(--in); }   /* resume: the text beside it wraps any
 .tree span:nth-of-type(4) { bottom: 0; left: 4%; }
 .tree span:nth-of-type(5) { bottom: 0; right: 0; }
 
+#ask { font: inherit; text-transform: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 10px 0; margin: -10px 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+#ask:hover { text-decoration-thickness: 2px; }
+
 /* resume and certificates */
 section.part { clear: both; }
 .item > * + * { margin-top: 0; }
