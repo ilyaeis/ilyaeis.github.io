@@ -14,8 +14,10 @@
 ## Portfolio
 
 - [Portfolio](https://ilyaeis.github.io/): one page: his work at Giraffe360 with frames from its public videos. Section anchors:
-  - [#work](https://ilyaeis.github.io/#work): the windows and mirrors fix, the looped drone video, the Gen5 outside reconstruction, the 3D Walkthrough, each with a frame and a link to the public post.
-  - [#code](https://ilyaeis.github.io/#code): the training algorithms, the faster training, leading three engineers on outside reconstruction.
+  - [#work](https://ilyaeis.github.io/#work): clear windows and mirrors, before and after.
+  - [#loop](https://ilyaeis.github.io/#loop): the looped drone video, with a drawing of the path algorithm.
+  - [#outside](https://ilyaeis.github.io/#outside): outside reconstruction and 3D Walkthrough for the Gen5 Camera, the project he led.
+  - [#code](https://ilyaeis.github.io/#code): the faster training and the research tree (837 tested ideas).
 
 ## Apps
 

@@ -45,7 +45,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
-<link rel="stylesheet" href="css/style.css?v=18">
+<link rel="stylesheet" href="css/style.css?v=19">
 <!-- import map for js/head.js; Spark needs three/addons/ too -->
 <script type="importmap">
 { "imports": {
@@ -64,7 +64,7 @@
     <div class="me-stage" id="me-stage" role="img" aria-label="Ilja's head as a 3D Gaussian splat. Drag to turn it.">
       <img src="assets/head/poster.webp" alt="" width="220" height="220" decoding="async" fetchpriority="low">
     </div>
-    <figcaption>Drag my head<br><span class="me-switch" role="group" aria-label="Show the head as" hidden><button type="button" data-mode="splat" aria-pressed="true">splat</button> or <button type="button" data-mode="mesh" aria-pressed="false">mesh</button></span></figcaption>
+    <figcaption>Drag my head<br><span class="me-switch switch" role="group" aria-label="Show the head as" hidden><button type="button" data-mode="splat" aria-pressed="true">splat</button> or <button type="button" data-mode="mesh" aria-pressed="false">mesh</button></span></figcaption>
   </figure>
   <p><strong class="name">Ilja Safronovs</strong><br>R&amp;D engineer<br>3D reconstruction<br>Giraffe360, Riga<br>Bachelor&rsquo;s student until 2028</p>
   <h1>I like solving problems.<br>Right now they are in 3D.</h1>
@@ -75,36 +75,55 @@
   </p>
 </section>
 
-<section id="work" aria-label="Work">
-  <p>These are not photos. Each picture is a frame from a 3D scene that we built from a camera scan.</p>
-  <ul class="grid">
-    <li><a href="https://www.instagram.com/p/DZsNRB8o772/">
-      <img src="assets/work/windows.webp" width="752" height="501" alt="The same window in a splat before and after: a green blur outside, then separate trees in a garden" decoding="async">
-      <strong>Clear windows and mirrors.</strong> <span>Default in all Giraffe360 Gaussian splat videos since June 2026.</span></a></li>
-    <li><a href="https://www.instagram.com/p/Dd9ODBVIHhE/">
-      <img src="assets/work/looped.webp" width="1080" height="720" alt="Frame of a looped drone video: a bright living room with plants and a wooden floor" decoding="async">
-      <strong>Looped drone video.</strong> <span>I suggested the idea and built it with designers, product, front-end and back-end. Now a product.</span></a></li>
-    <li><a href="https://www.instagram.com/p/DgaFXZWInQc/">
-      <img src="assets/work/outside.webp" width="1080" height="720" alt="Frame of an outside drone video: a red wooden house with a terrace" decoding="async" loading="lazy">
-      <strong>Outside reconstruction.</strong> <span>I led the project, for the walkthrough and videos. In production for the Gen5 Camera.</span></a></li>
-    <li><a href="https://www.instagram.com/p/DgNehZBIr6F/">
-      <img src="assets/work/walkthrough.webp" width="1080" height="720" alt="Frame of a 3D Walkthrough: a living room with a view of the dunes and the sea" decoding="async" loading="lazy">
-      <strong>3D Walkthrough.</strong> <span>I improved the reconstruction behind it.</span></a></li>
-  </ul>
+<section id="work">
+  <h2>Clear windows and mirrors</h2>
+  <div class="grid ab" id="ab">
+    <div class="pair"><img src="assets/work/loft-before.webp" width="688" height="369" alt="Before: the view behind a large window is a brown blur" decoding="async"><img src="assets/work/loft-after.webp" width="688" height="369" alt="After: houses, trees and a road are clear behind the same window" decoding="async"></div>
+    <div class="pair"><img src="assets/work/pool-before.webp" width="640" height="343" alt="Before: the houses behind the pool are smeared" decoding="async"><img src="assets/work/pool-after.webp" width="640" height="343" alt="After: the roofs and a palm tree are clear behind the pool" decoding="async"></div>
+  </div>
+  <p class="switch" id="ab-switch" role="group" aria-label="Show the windows"><button type="button" data-mode="before" aria-pressed="true">before</button> or <button type="button" data-mode="after" aria-pressed="false">after</button></p>
+  <p>Our 3D scenes used to show a blur behind windows and in mirrors. I found the cause and fixed it in our training code. It has been the default in all Giraffe360 Gaussian splat videos since June 2026.</p>
+  <p><a href="https://www.instagram.com/p/DZsNRB8o772/">Video on Instagram</a></p>
 </section>
 
-<section id="code" aria-label="Results">
+<section id="loop">
+  <h2>Looped drone video</h2>
+  <div class="grid">
+    <canvas id="loop-plan" role="img" aria-label="Plan of a room. Possible views appear, two of them stay, and they join into one closed flight in the shape of an eight."></canvas>
+    <canvas id="loop-view" role="img" aria-label="Line drawing of the same room, as the drone sees it on its flight."></canvas>
+  </div>
+  <p>One virtual flight per room, planned by an algorithm that I developed. It looks for good views, joins the best ones into one smooth loop between the walls and the furniture, and ends where it started. The drawing is a simple version in a made-up room.</p>
+  <p>I suggested the idea and built it with designers, product, front-end and back-end. It is a product now.</p>
+  <p><a href="https://www.instagram.com/p/Dd9ODBVIHhE/">Video on Instagram</a></p>
+</section>
+
+<section id="outside">
+  <h2>Outside reconstruction and 3D Walkthrough</h2>
+  <div class="grid photos">
+    <img src="assets/work/outside-1.webp" width="720" height="960" alt="A red wooden house with a terrace, seen from above" loading="lazy" decoding="async">
+    <img src="assets/work/walk-1.webp" width="720" height="960" alt="Bean bags in a glass room with a view of the sea" loading="lazy" decoding="async">
+    <img src="assets/work/outside-2.webp" width="720" height="960" alt="A long grey house with a terrace and a lawn" loading="lazy" decoding="async">
+    <img src="assets/work/walk-2.webp" width="720" height="960" alt="A living room with a wooden ceiling, a sofa and a kitchen" loading="lazy" decoding="async">
+    <img src="assets/work/outside-3.webp" width="720" height="960" alt="The terrace of the grey house from close up" loading="lazy" decoding="async">
+    <img src="assets/work/walk-3.webp" width="720" height="960" alt="The same living room, turned to the window and the dunes" loading="lazy" decoding="async">
+  </div>
+  <p>A home as one 3D scene, inside and outside. You can walk through it, or fly around the house in a video. These are frames from such scenes, not photos.</p>
+  <p>I led this project for the Gen5 Camera with three engineers, from understanding the product to production. My team lead helped.</p>
+  <p class="links"><a href="https://www.instagram.com/p/DgaFXZWInQc/">Outside video</a> <a href="https://www.instagram.com/p/DgNehZBIr6F/">Walkthrough video</a></p>
+</section>
+
+<section id="code">
+  <h2>Research</h2>
   <p><strong>I optimized the training of our 3D reconstruction.</strong> Our full pipeline went from 2&nbsp;h&nbsp;30&nbsp;min to 1&nbsp;h&nbsp;30&nbsp;min.</p>
-  <p><strong>I led three engineers on outside 3D reconstruction</strong>, for the walkthrough and videos, from understanding the product to production. My team lead helped.</p>
   <p><strong>I research how to improve Gaussian splatting.</strong> It is constant work: I read new papers, try ideas in our training and test what works and what does not.</p>
   <img src="assets/work/tree.svg?v=2" width="910" height="690" alt="A tree with 837 dots, one for each idea tested: 289 held up, 309 did not, 239 gave no clear answer" loading="lazy" decoding="async">
   <p>837 ideas from this research, September to December 2026. Full dot: it held up (289). Ring: it did not (309). Small dot: no clear answer (239).</p>
   <p>Next, I want to grow into leading a team.</p>
-  <p>This is work with the R&amp;D team at Giraffe360. The pictures are frames from Giraffe360&rsquo;s public videos.</p>
+  <p>This is work with the R&amp;D team at Giraffe360. The pictures of homes are frames from Giraffe360&rsquo;s public videos.</p>
 </section>
 
 </main>
 
-<script type="module" src="js/page.js?v=9"></script>
+<script type="module" src="js/page.js?v=10"></script>
 </body>
 </html>

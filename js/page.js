@@ -45,3 +45,20 @@ if (me && window.WebGLRenderingContext) {
     if (document.readyState === 'complete') go();
     else addEventListener('load', go, { once: true });
 }
+
+// Windows: before and after take turns until the visitor picks one.
+const ab = document.getElementById('ab');
+if (ab) {
+    const buttons = [...document.querySelectorAll('#ab-switch button')];
+    const set = mode => {
+        ab.classList.toggle('after', mode === 'after');
+        for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.mode === mode));
+    };
+    const timer = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0
+        : setInterval(() => set(ab.classList.contains('after') ? 'before' : 'after'), 2000);
+    for (const b of buttons) b.addEventListener('click', () => { clearInterval(timer); set(b.dataset.mode); });
+}
+
+// The looped drone drawing.
+const plan = document.getElementById('loop-plan');
+if (plan) import('./loop.js?v=1').then(m => m.mountLoop(plan, document.getElementById('loop-view')));

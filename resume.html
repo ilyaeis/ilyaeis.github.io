@@ -81,7 +81,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
-    <link rel="stylesheet" href="css/style.css?v=18">
+    <link rel="stylesheet" href="css/style.css?v=19">
     <script type="importmap">
     { "imports": {
         "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js",
@@ -98,7 +98,7 @@
     <div class="me-stage" id="me-stage" role="img" aria-label="Ilja's head as a 3D Gaussian splat. Drag to turn it.">
       <img src="assets/head/poster.webp" alt="" width="220" height="220" decoding="async" fetchpriority="low">
     </div>
-    <figcaption><span class="me-switch" role="group" aria-label="Show the head as" hidden><button type="button" data-mode="splat" aria-pressed="true">splat</button> or <button type="button" data-mode="mesh" aria-pressed="false">mesh</button></span></figcaption>
+    <figcaption><span class="me-switch switch" role="group" aria-label="Show the head as" hidden><button type="button" data-mode="splat" aria-pressed="true">splat</button> or <button type="button" data-mode="mesh" aria-pressed="false">mesh</button></span></figcaption>
   </figure>
   <h1 class="name">Ilja Safronovs</h1>
   <p>R&amp;D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360. Riga, Latvia.</p>
@@ -119,9 +119,9 @@
         <p><strong>Giraffe360</strong>, Junior Software Engineer in the R&amp;D team<br>Riga, July 2025 to present</p>
         <ul>
           <li><strong>Fixed blurry windows, outdoor views and mirrors in our 3D videos.</strong> I found the cause and fixed it in our training code. It builds on the team&rsquo;s earlier window masks. It has been the default in all Giraffe360 Gaussian splat videos since June 2026. <a href="https://www.instagram.com/p/DZsNRB8o772/">Before and after</a></li>
-          <li><strong>Led three engineers on outside 3D reconstruction for the Gen5 Camera</strong>, for both the 3D Walkthrough and videos (October 2026). It is in production. I coordinated the work from understanding the product to production, with help from my team lead. I wrote most of the code, from the camera poses (structure from motion and bundle adjustment) to the training, reviewed and merged the other engineers&rsquo; code, and made the release. <a href="https://www.instagram.com/p/DgaFXZWInQc/">Outside drone video</a></li>
-          <li><strong>Improved the reconstruction behind the 3D Walkthrough</strong> and mentored a junior engineer. Our training has used their denser LiDAR depth since October 2026. <a href="https://www.instagram.com/p/DgNehZBIr6F/">3D Walkthrough</a></li>
-          <li><strong>Built the looped drone video</strong>, one virtual flight per room. I suggested the idea at the February 2026 hackathon and it was approved. I worked with designers, product, front-end and back-end, and implemented the camera path and the video pipeline. It is a product now. <a href="https://www.instagram.com/p/Dd9ODBVIHhE/">Looped drone video</a></li>
+          <li><strong>Led three engineers on outside 3D reconstruction for the Gen5 Camera</strong>, for both the 3D Walkthrough and videos (October 2026). It is in production. I coordinated the work from understanding the product to production, with help from my team lead. I wrote most of the code, from the camera poses (structure from motion and bundle adjustment) to the training, reviewed and merged the other engineers&rsquo; code, and made the release. <a href="https://www.instagram.com/p/DgaFXZWInQc/">Outside video</a>, <a href="https://www.instagram.com/p/DgNehZBIr6F/">3D Walkthrough</a></li>
+          <li><strong>Mentored a junior engineer.</strong> Our training has used their denser LiDAR depth since October 2026.</li>
+          <li><strong>Built the looped drone video</strong>, one virtual flight per room. I developed the algorithm that plans the camera path: it looks for good views and joins the best ones into one smooth closed loop between the walls and the furniture. I suggested the idea at the February 2026 hackathon, it was approved, and I built it with designers, product, front-end and back-end. It is a product now. <a href="https://www.instagram.com/p/Dd9ODBVIHhE/">Looped drone video</a></li>
           <li><strong>Optimized the training of our 3D reconstruction.</strong> Our full pipeline went from 2&nbsp;h&nbsp;30&nbsp;min to 1&nbsp;h&nbsp;30&nbsp;min. One of my changes made training 8.6&nbsp;% faster on an RTX 3090 at the same quality. I made most of the pipeline&rsquo;s releases from September to November 2026.</li>
           <li><strong>Constant research on how to improve Gaussian splatting.</strong> I read new papers, try ideas in our training and test what works and what does not. Results so far include a strategy for pruning and relocating Gaussians, built on the team&rsquo;s earlier work, and regularizers that improve the quality of the reconstruction. In July 2026 tests, one part of the strategy and two other training changes together gave 13 to 16&nbsp;% fewer Gaussians at equal or better quality.</li>
           <li><strong>Implemented Taming 3DGS (Mallick et al., 2024) and Analytic-Splatting (Liang et al., 2024) from the papers.</strong> For Analytic-Splatting I wrote the CUDA forward and backward kernels in our gsplat fork. We use Analytic-Splatting for downsampling.</li>
@@ -208,6 +208,6 @@
     // ?print=dark: dark print palette, used to build resume-dark.pdf.
     if (/[?&]print=dark/.test(location.search)) document.documentElement.classList.add('print-dark');
 </script>
-<script type="module" src="js/page.js?v=9"></script>
+<script type="module" src="js/page.js?v=10"></script>
 </body>
 </html>
