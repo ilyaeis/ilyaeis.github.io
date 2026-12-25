@@ -15,7 +15,7 @@ const MESH_URL = 'assets/head/head-mesh.glb';
 const TARGET = new THREE.Vector3(0, -0.03, 0);
 const DIST = 0.85, FOV = 30;
 const PITCH_LIMIT = 0.35;                // rad, up and down
-const SWING = 0.6, SWING_SPEED = 0.55;   // rad to each side, rad/s of the sine
+const SWING = 0.4, SWING_SPEED = 0.6;    // rad to each side, rad/s of the sine
 const DRAG_GAIN = 0.01;                  // rad per CSS px
 const DAMP = 10;                         // 1/s
 const DPR_MAX = 2;
