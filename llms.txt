@@ -5,7 +5,7 @@
 ## Resume
 
 - [resume.md](https://ilyaeis.github.io/resume.md): full resume in Markdown
-- [Certificates](https://ilyaeis.github.io/certificates/): four certificates with scans
+- [Certificates](https://ilyaeis.github.io/certificates/): four certificates, three with scans
 - [resume.json](https://ilyaeis.github.io/resume.json): the same content in JSON Resume format
 - [resume.html](https://ilyaeis.github.io/resume.html): the HTML page
 - [resume.pdf](https://ilyaeis.github.io/resume.pdf): printable PDF (white)

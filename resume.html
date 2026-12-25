@@ -32,7 +32,7 @@
     {
         "@context": "https://schema.org",
         "@type": "ProfilePage",
-        "dateCreated": "2025-01-01",
+        "dateCreated": "2025-02-13",
         "dateModified": "2026-12-25",
         "mainEntity": {
             "@type": "Person",
@@ -46,13 +46,12 @@
             "address": { "@type": "PostalAddress", "addressLocality": "Riga", "addressCountry": "LV" },
             "knowsLanguage": ["lv", "en", "ru"],
             "alumniOf": [
-                { "@type": "CollegeOrUniversity", "name": "Riga Technical University" },
                 { "@type": "HighSchool", "name": "Riga State Classical Gymnasium" }
             ],
             "worksFor": { "@type": "Organization", "name": "Giraffe360", "url": "https://www.giraffe360.com/" },
             "hasOccupation": [{
                 "@type": "Role",
-                "roleName": "Junior Software Engineer, R&D",
+                "roleName": "R&D Engineer",
                 "startDate": "2025-07-01",
                 "worksFor": { "@type": "Organization", "name": "Giraffe360", "url": "https://www.giraffe360.com/" },
                 "hasOccupation": {
@@ -81,7 +80,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
-    <link rel="stylesheet" href="css/style.css?v=19">
+    <link rel="stylesheet" href="css/style.css?v=20">
     <script type="importmap">
     { "imports": {
         "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js",
@@ -101,13 +100,13 @@
     <figcaption><span class="me-switch switch" role="group" aria-label="Show the head as" hidden><button type="button" data-mode="splat" aria-pressed="true">splat</button> or <button type="button" data-mode="mesh" aria-pressed="false">mesh</button></span></figcaption>
   </figure>
   <h1 class="name">Ilja Safronovs</h1>
-  <p>R&amp;D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360. Riga, Latvia.</p>
+  <p>R&amp;D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360 since July 2025. Riga, Latvia.</p>
   <p class="links">
     <a class="screen" href="resume.pdf">PDF</a>
     <a class="screen" href="certificates/">Certificates</a>
-    <a href="mailto:ilya.safronos@gmail.com"><span class="screen">Email</span><span class="print">ilya.safronos@gmail.com</span></a>
     <a href="https://www.linkedin.com/in/ilja-safronovs" rel="me"><span class="screen">LinkedIn</span><span class="print">linkedin.com/in/ilja-safronovs</span></a>
     <a href="https://github.com/ilyaeis" rel="me"><span class="screen">GitHub</span><span class="print">github.com/ilyaeis</span></a>
+    <a href="mailto:ilya.safronos@gmail.com">ilya.safronos@gmail.com</a>
     <a class="print" href="https://ilyaeis.github.io/">ilyaeis.github.io</a>
   </p>
   <p>I am a life-long student. I enjoy learning, solving problems and exploring. At Giraffe360 I work on Gaussian splatting: our pipeline takes 360° panoramas, fisheye images and LiDAR scans of a home and turns them into a 3D scene, and that scene into video. I develop algorithms in PyTorch and CUDA and read new papers. I also study financial engineering, to learn more mathematics and finance.</p>
@@ -116,7 +115,7 @@
     <h2>Experience</h2>
     <div class="body">
       <div class="item">
-        <p><strong>Giraffe360</strong>, Junior Software Engineer in the R&amp;D team<br>Riga, July 2025 to present</p>
+        <p><strong>Giraffe360</strong>, R&amp;D Engineer<br>Riga, July 2025 to present</p>
         <ul>
           <li><strong>Fixed blurry windows, outdoor views and mirrors in our 3D videos.</strong> I found the cause and fixed it in our training code. It builds on the team&rsquo;s earlier window masks. It has been the default in all Giraffe360 Gaussian splat videos since June 2026. <a href="https://www.instagram.com/p/DZsNRB8o772/">Before and after</a></li>
           <li><strong>Led three engineers on outside 3D reconstruction for the Gen5 Camera</strong>, for both the 3D Walkthrough and videos (October 2026). It is in production. I coordinated the work from understanding the product to production, with help from my team lead. I wrote most of the code, from the camera poses (structure from motion and bundle adjustment) to the training, reviewed and merged the other engineers&rsquo; code, and made the release. <a href="https://www.instagram.com/p/DgaFXZWInQc/">Outside video</a>, <a href="https://www.instagram.com/p/DgNehZBIr6F/">3D Walkthrough</a></li>
@@ -143,14 +142,12 @@
     <h2>Skills</h2>
     <div class="body">
       <div class="lines">
+        <p><strong>3D.</strong> Gaussian splatting with gsplat (MCMC, pruning and relocation, custom CUDA kernels), structure from motion and bundle adjustment with COLMAP, equirectangular and fisheye camera models, LiDAR depth priors.</p>
+        <p><strong>Programming.</strong> Python, C++, CUDA, Rust/wgpu, JavaScript/three.js, SQL.</p>
+        <p><strong>Machine learning.</strong> PyTorch, deep learning, computer vision.</p>
+        <p><strong>Mathematics.</strong> Statistics, probability, econometrics, time series, Monte Carlo simulation, numerical analysis, differential equations.</p>
+        <p><strong>Tools.</strong> Linux, Docker, Git and GitLab CI, AWS S3, Node.js (MCP servers).</p>
         <p><strong>With people.</strong> Teamwork, problem solving, communication, curiosity, leadership, product development.</p>
-        <p><strong>3D.</strong> Gaussian splatting with gsplat (MCMC, pruning and relocation, custom CUDA kernels), 3D reconstruction, computer vision, structure from motion and bundle adjustment with COLMAP, equirectangular and fisheye camera models, LiDAR depth priors.</p>
-        <p><strong>Machine learning.</strong> PyTorch, deep learning, neural networks, CNNs, GANs, VAEs, transformers.</p>
-        <p><strong>Programming.</strong> Python, C++, CUDA, Rust/wgpu, JavaScript/three.js, Java, SQL, R, Dart/Flutter, algorithms, data structures.</p>
-        <p><strong>Mathematics and finance.</strong> Statistics, probability, econometrics, time series and economic forecasting, Monte Carlo simulation, numerical analysis, differential equations, financial engineering, financial analysis, data analysis.</p>
-        <p><strong>Tools.</strong> Linux, Docker, Git and GitLab CI, AWS S3, Node.js (MCP servers), high-performance computing, Microsoft Excel.</p>
-        <p><strong>Security.</strong> SIEM, incident response, intrusion detection, risk management.</p>
-        <p><strong>Craft.</strong> Jewelry making, work with customers.</p>
         <p><strong>Languages.</strong> Latvian, English, Russian.</p>
       </div>
     </div>

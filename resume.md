@@ -1,6 +1,6 @@
 # Ilja Safronovs
 
-R&D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360. Riga, Latvia.
+R&D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360 since July 2025. Riga, Latvia.
 
 [ilya.safronos@gmail.com](mailto:ilya.safronos@gmail.com) | [ilyaeis.github.io](https://ilyaeis.github.io/) | [LinkedIn](https://www.linkedin.com/in/ilja-safronovs) | [GitHub](https://github.com/ilyaeis)
 
@@ -8,7 +8,7 @@ I am a life-long student. I enjoy learning, solving problems and exploring. At G
 
 ## Experience
 
-### Giraffe360, Junior Software Engineer in the R&D team
+### Giraffe360, R&D Engineer
 
 Riga, July 2025 to present
 
@@ -35,14 +35,12 @@ Started making jewelry.
 
 ## Skills
 
+- **3D.** Gaussian splatting with gsplat (MCMC, pruning and relocation, custom CUDA kernels), structure from motion and bundle adjustment with COLMAP, equirectangular and fisheye camera models, LiDAR depth priors.
+- **Programming.** Python, C++, CUDA, Rust/wgpu, JavaScript/three.js, SQL.
+- **Machine learning.** PyTorch, deep learning, computer vision.
+- **Mathematics.** Statistics, probability, econometrics, time series, Monte Carlo simulation, numerical analysis, differential equations.
+- **Tools.** Linux, Docker, Git and GitLab CI, AWS S3, Node.js (MCP servers).
 - **With people.** Teamwork, problem solving, communication, curiosity, leadership, product development.
-- **3D.** Gaussian splatting with gsplat (MCMC, pruning and relocation, custom CUDA kernels), 3D reconstruction, computer vision, structure from motion and bundle adjustment with COLMAP, equirectangular and fisheye camera models, LiDAR depth priors.
-- **Machine learning.** PyTorch, deep learning, neural networks, CNNs, GANs, VAEs, transformers.
-- **Programming.** Python, C++, CUDA, Rust/wgpu, JavaScript/three.js, Java, SQL, R, Dart/Flutter, algorithms, data structures.
-- **Mathematics and finance.** Statistics, probability, econometrics, time series and economic forecasting, Monte Carlo simulation, numerical analysis, differential equations, financial engineering, financial analysis, data analysis.
-- **Tools.** Linux, Docker, Git and GitLab CI, AWS S3, Node.js (MCP servers), high-performance computing, Microsoft Excel.
-- **Security.** SIEM, incident response, intrusion detection, risk management.
-- **Craft.** Jewelry making, work with customers.
 - **Languages.** Latvian, English, Russian.
 
 ## Education

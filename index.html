@@ -35,7 +35,6 @@
     "jobTitle": "R&D Engineer",
     "description": "R&D engineer at Giraffe360 in Riga. Works on 3D Gaussian splatting from sparse panoramas and LiDAR depth (PyTorch, CUDA, COLMAP).",
     "address": { "@type": "PostalAddress", "addressLocality": "Riga", "addressCountry": "LV" },
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Riga Technical University" },
     "worksFor": { "@type": "Organization", "name": "Giraffe360", "url": "https://www.giraffe360.com/" },
     "knowsAbout": ["3D Gaussian splatting", "3D reconstruction", "structure from motion", "computer vision", "PyTorch", "CUDA", "gsplat", "COLMAP", "Python", "C++"],
     "sameAs": ["https://www.linkedin.com/in/ilja-safronovs", "https://github.com/ilyaeis"]
@@ -45,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
-<link rel="stylesheet" href="css/style.css?v=19">
+<link rel="stylesheet" href="css/style.css?v=20">
 <!-- import map for js/head.js; Spark needs three/addons/ too -->
 <script type="importmap">
 { "imports": {
@@ -70,8 +69,8 @@
   <h1>I like solving problems.<br>Right now they are in 3D.</h1>
   <p>Gaussian splatting turns photos of a home into a 3D scene. I develop algorithms for it at Giraffe360.</p>
   <p class="links">
-    <span><a href="resume.html">Resume</a> <a href="certificates/">Certificates</a></span>
-    <span><a href="mailto:ilya.safronos@gmail.com">Email</a> <a href="https://www.linkedin.com/in/ilja-safronovs" rel="me">LinkedIn</a> <a href="https://github.com/ilyaeis" rel="me">GitHub</a></span>
+    <span><a href="resume.html">Resume</a> <a href="certificates/">Certificates</a> <a href="https://www.linkedin.com/in/ilja-safronovs" rel="me">LinkedIn</a> <a href="https://github.com/ilyaeis" rel="me">GitHub</a></span>
+    <a href="mailto:ilya.safronos@gmail.com">ilya.safronos@gmail.com</a>
   </p>
 </section>
 
@@ -108,7 +107,7 @@
     <img src="assets/work/walk-3.webp" width="720" height="960" alt="The same living room, turned to the window and the dunes" loading="lazy" decoding="async">
   </div>
   <p>A home as one 3D scene, inside and outside. You can walk through it, or fly around the house in a video. These are frames from such scenes, not photos.</p>
-  <p>I led this project for the Gen5 Camera with three engineers, from understanding the product to production. My team lead helped.</p>
+  <p>I led this project for the Gen5 Camera with three engineers. I ran the communication between them, wrote most of the code, and reviewed and merged theirs. My team lead helped. It is in production.</p>
   <p class="links"><a href="https://www.instagram.com/p/DgaFXZWInQc/">Outside video</a> <a href="https://www.instagram.com/p/DgNehZBIr6F/">Walkthrough video</a></p>
 </section>
 
@@ -116,8 +115,12 @@
   <h2>Research</h2>
   <p><strong>I optimized the training of our 3D reconstruction.</strong> Our full pipeline went from 2&nbsp;h&nbsp;30&nbsp;min to 1&nbsp;h&nbsp;30&nbsp;min.</p>
   <p><strong>I research how to improve Gaussian splatting.</strong> It is constant work: I read new papers, try ideas in our training and test what works and what does not.</p>
-  <img src="assets/work/tree.svg?v=2" width="910" height="690" alt="A tree with 837 dots, one for each idea tested: 289 held up, 309 did not, 239 gave no clear answer" loading="lazy" decoding="async">
-  <p>837 ideas from this research, September to December 2026. Full dot: it held up (289). Ring: it did not (309). Small dot: no clear answer (239).</p>
+  <figure class="tree">
+    <img src="assets/work/tree.svg?v=3" width="910" height="690" alt="A tree with 837 dots in five branches. 289 ideas were confirmed, 309 were rejected and 239 have no clear answer." loading="lazy" decoding="async">
+    <span>windows and mirrors</span><span>camera<br>positions</span><span>quality</span><span>outside</span><span>video and pipeline</span>
+  </figure>
+  <p>Each dot is one idea that I tested from September to December 2026: a change to our 3D reconstruction, or a guess about why something goes wrong.</p>
+  <p>&#9679; the test confirmed it: 289<br>&#9675; the test rejected it: 309<br>&bull; no clear answer: 239</p>
   <p>Next, I want to grow into leading a team.</p>
   <p>This is work with the R&amp;D team at Giraffe360. The pictures of homes are frames from Giraffe360&rsquo;s public videos.</p>
 </section>

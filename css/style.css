@@ -47,6 +47,7 @@ p > a, li > a, .links a { display: inline-block; padding: 10px 0; margin: -10px 
 .me { float: right; width: 7.5rem; margin: -1rem 0 0 -0.75rem; text-align: center; }
 @media (min-width: 700px) { .me { width: 9rem; margin-left: var(--in); } }
 @media (max-width: 379px) { .me { width: 7rem; margin-top: 0; } }
+main > .me { margin-left: var(--in); }   /* resume: the text beside it wraps anyway */
 .me-stage { position: relative; aspect-ratio: 1; touch-action: pan-y; user-select: none; -webkit-user-select: none;
   -webkit-mask-image: radial-gradient(ellipse 50% 56% at 50% 42%, #000 72%, transparent 100%); mask-image: radial-gradient(ellipse 50% 56% at 50% 42%, #000 72%, transparent 100%); }
 .me-stage.live { cursor: grab; }
@@ -70,6 +71,15 @@ p > a, li > a, .links a { display: inline-block; padding: 10px 0; margin: -10px 
 .pair { position: relative; }
 .pair img + img { position: absolute; inset: 0; opacity: 0; transition: opacity 0.4s; }
 .ab.after .pair img + img { opacity: 1; }
+
+/* the research tree: one label at each branch */
+.tree { position: relative; padding-top: 1.5em; }
+.tree span { position: absolute; }
+.tree span:nth-of-type(1) { top: 0; left: 46%; transform: translateX(-50%); white-space: nowrap; }
+.tree span:nth-of-type(2) { bottom: 72%; left: 0; }
+.tree span:nth-of-type(3) { top: 14%; right: 0; }
+.tree span:nth-of-type(4) { bottom: 0; left: 4%; }
+.tree span:nth-of-type(5) { bottom: 0; right: 0; }
 
 /* resume and certificates */
 section.part { clear: both; }

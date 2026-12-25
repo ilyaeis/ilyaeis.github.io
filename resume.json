@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/jsonresume.org/master/packages/schema/schema.json",
   "basics": {
     "name": "Ilja Safronovs",
-    "label": "R&D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360. Riga, Latvia.",
+    "label": "R&D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360 since July 2025. Riga, Latvia.",
     "email": "ilya.safronos@gmail.com",
     "url": "https://ilyaeis.github.io/",
     "summary": "I am a life-long student. I enjoy learning, solving problems and exploring. At Giraffe360 I work on Gaussian splatting: our pipeline takes 360° panoramas, fisheye images and LiDAR scans of a home and turns them into a 3D scene, and that scene into video. I develop algorithms in PyTorch and CUDA and read new papers. I also study financial engineering, to learn more mathematics and finance.",
@@ -25,7 +25,7 @@
   "work": [
     {
       "name": "Giraffe360",
-      "position": "Junior Software Engineer in the R&D team",
+      "position": "R&D Engineer",
       "startDate": "2025-07",
       "url": "https://www.giraffe360.com/",
       "location": "Riga",
@@ -58,37 +58,12 @@
   ],
   "skills": [
     {
-      "name": "With people",
-      "keywords": [
-        "teamwork",
-        "problem solving",
-        "communication",
-        "curiosity",
-        "leadership",
-        "product development"
-      ]
-    },
-    {
       "name": "3D",
       "keywords": [
         "Gaussian splatting with gsplat (MCMC, pruning and relocation, custom CUDA kernels)",
-        "3D reconstruction",
-        "computer vision",
         "structure from motion and bundle adjustment with COLMAP",
         "equirectangular and fisheye camera models",
         "LiDAR depth priors"
-      ]
-    },
-    {
-      "name": "Machine learning",
-      "keywords": [
-        "PyTorch",
-        "deep learning",
-        "neural networks",
-        "CNNs",
-        "GANs",
-        "VAEs",
-        "transformers"
       ]
     },
     {
@@ -99,27 +74,27 @@
         "CUDA",
         "Rust/wgpu",
         "JavaScript/three.js",
-        "Java",
-        "SQL",
-        "R",
-        "Dart/Flutter",
-        "algorithms",
-        "data structures"
+        "SQL"
       ]
     },
     {
-      "name": "Mathematics and finance",
+      "name": "Machine learning",
       "keywords": [
-        "statistics",
+        "PyTorch",
+        "deep learning",
+        "computer vision"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "keywords": [
+        "Statistics",
         "probability",
         "econometrics",
-        "time series and economic forecasting",
+        "time series",
         "Monte Carlo simulation",
         "numerical analysis",
-        "differential equations",
-        "financial engineering",
-        "financial analysis",
-        "data analysis"
+        "differential equations"
       ]
     },
     {
@@ -129,25 +104,18 @@
         "Docker",
         "Git and GitLab CI",
         "AWS S3",
-        "Node.js (MCP servers)",
-        "high-performance computing",
-        "Microsoft Excel"
+        "Node.js (MCP servers)"
       ]
     },
     {
-      "name": "Security",
+      "name": "With people",
       "keywords": [
-        "SIEM",
-        "incident response",
-        "intrusion detection",
-        "risk management"
-      ]
-    },
-    {
-      "name": "Craft",
-      "keywords": [
-        "jewelry making",
-        "work with customers"
+        "Teamwork",
+        "problem solving",
+        "communication",
+        "curiosity",
+        "leadership",
+        "product development"
       ]
     }
   ],
