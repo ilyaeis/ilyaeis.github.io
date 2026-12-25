@@ -8,8 +8,8 @@
     <title>Ilja Safronovs, resume: R&amp;D engineer, 3D reconstruction</title>
     <meta name="description" content="Resume of Ilja Safronovs, R&amp;D engineer at Giraffe360 in Riga. 3D Gaussian splatting from sparse 360° panoramas and LiDAR depth (PyTorch, CUDA, COLMAP); he fixes what looks wrong in the 3D videos.">
     <meta name="author" content="Ilja Safronovs">
-    <meta name="theme-color" content="#121110">
-    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
     <link rel="canonical" href="https://ilyaeis.github.io/resume.html">
     <link rel="me" href="https://github.com/ilyaeis">
     <link rel="alternate" type="text/markdown" href="resume.md">
@@ -21,18 +21,18 @@
     <meta property="og:url" content="https://ilyaeis.github.io/resume.html">
     <meta property="og:title" content="Ilja Safronovs, resume: R&amp;D engineer, 3D reconstruction">
     <meta property="og:description" content="R&amp;D engineer at Giraffe360 in Riga. 3D Gaussian splatting from sparse 360° panoramas and LiDAR depth (PyTorch, CUDA, COLMAP); he fixes what looks wrong in the 3D videos.">
-    <meta property="og:image" content="https://ilyaeis.github.io/assets/og-image.png?v=4">
+    <meta property="og:image" content="https://ilyaeis.github.io/assets/og-image.png?v=5">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://ilyaeis.github.io/assets/og-image.png?v=4">
+    <meta name="twitter:image" content="https://ilyaeis.github.io/assets/og-image.png?v=5">
 
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "ProfilePage",
         "dateCreated": "2025-01-01",
-        "dateModified": "2026-11-08",
+        "dateModified": "2026-12-25",
         "mainEntity": {
             "@type": "Person",
             "@id": "https://ilyaeis.github.io/#me",
@@ -51,7 +51,7 @@
             "worksFor": { "@type": "Organization", "name": "Giraffe360", "url": "https://www.giraffe360.com/" },
             "hasOccupation": [{
                 "@type": "Role",
-                "roleName": "R&D Engineer",
+                "roleName": "Junior Software Engineer, R&D",
                 "startDate": "2025-07-01",
                 "worksFor": { "@type": "Organization", "name": "Giraffe360", "url": "https://www.giraffe360.com/" },
                 "hasOccupation": {
@@ -66,11 +66,10 @@
                     "name": "Professional Bachelor, Financial Engineering (in progress, expected 2028)",
                     "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Riga Technical University" }
                 },
-                {
-                    "@type": "EducationalOccupationalCredential",
-                    "name": "AI Talent Program, Oct 2024 to Jul 2025",
-                    "recognizedBy": { "@type": "Organization", "name": "Ponder" }
-                }
+                {"@type": "EducationalOccupationalCredential", "name": "AI Talent Program", "credentialCategory": "certificate", "dateCreated": "2025-07", "url": "https://ilyaeis.github.io/certificates/#ai-talent", "recognizedBy": {"@type": "Organization", "name": "Liepāja Technology Cluster"}},
+                {"@type": "EducationalOccupationalCredential", "name": "Forecasting Economic Processes", "credentialCategory": "certificate", "dateCreated": "2025-06", "url": "https://ilyaeis.github.io/certificates/#forecasting", "recognizedBy": {"@type": "Organization", "name": "Riga Technical University"}},
+                {"@type": "EducationalOccupationalCredential", "name": "Youthpass, Erasmus+", "credentialCategory": "certificate", "dateCreated": "2025-05", "url": "https://ilyaeis.github.io/certificates/#youthpass", "recognizedBy": {"@type": "Organization", "name": "Asociatia CPDIS"}},
+                {"@type": "EducationalOccupationalCredential", "name": "Google Cybersecurity", "credentialCategory": "certificate", "dateCreated": "2024-10", "url": "https://ilyaeis.github.io/certificates/#google-cybersecurity", "recognizedBy": {"@type": "Organization", "name": "Coursera"}}
             ],
             "knowsAbout": ["3D Gaussian splatting", "3D reconstruction", "structure from motion", "bundle adjustment", "computer vision", "PyTorch", "CUDA", "gsplat", "COLMAP", "Python", "C++", "Rust", "JavaScript"],
             "sameAs": ["https://www.linkedin.com/in/ilja-safronovs", "https://github.com/ilyaeis"]
@@ -81,7 +80,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
-    <link rel="stylesheet" href="css/resume.css?v=6">
+    <link rel="stylesheet" href="css/style.css?v=12">
     <script type="importmap">
     { "imports": {
         "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js",
@@ -92,70 +91,117 @@
 </head>
 <body>
 <main>
-    <nav class="topbar" aria-label="Page">
-        <a href="./">&larr; ilyaeis.github.io</a>
-        <a href="resume.pdf">PDF</a>
-    </nav>
+  <p class="back"><a href="./">&larr; ilyaeis.github.io</a></p>
 
-    <header>
-        <figure class="me">
-            <div class="me-stage" id="me-stage" role="img" aria-label="Ilja's head as a 3D Gaussian splat. Drag to turn it.">
-                <img src="assets/head/poster.webp" alt="" width="160" height="160" decoding="async" fetchpriority="low">
-            </div>
-            <figcaption>Me in 3D<span class="me-switch" role="group" aria-label="Show the head as" hidden>: <button type="button" data-mode="splat" aria-pressed="true">splat</button> or <button type="button" data-mode="mesh" aria-pressed="false">mesh</button></span>.<span class="me-how"> Phone video, COLMAP, gsplat. Mesh: PGSR.</span><span class="me-hint"></span></figcaption>
-        </figure>
-        <h1>Ilja Safronovs</h1>
-        <p class="role">R&amp;D engineer, 3D reconstruction. Giraffe360, Riga, Latvia, since July 2025. Bachelor&rsquo;s student at Riga Technical University until 2028.</p>
-        <p class="contact">
-            <a href="mailto:ilya.safronos@gmail.com">ilya.safronos@gmail.com</a>
-            <a href="https://github.com/ilyaeis" rel="me">github.com/ilyaeis</a>
-            <a href="https://www.linkedin.com/in/ilja-safronovs" rel="me">linkedin.com/in/ilja-safronovs</a>
-            <span class="print">ilyaeis.github.io</span>
-        </p>
-        <p class="summary">I work on 3D Gaussian splatting at Giraffe360: a pipeline that turns sparse 360° panoramas and LiDAR scans into splats, in PyTorch and CUDA. Most of my work starts with a reconstruction that looks wrong. <strong>I find the cause and fix it in our training code.</strong> I led three engineers on a new 3D reconstruction feature (Oct 2026).</p>
-    </header>
+  <figure class="me">
+    <div class="me-stage" id="me-stage" role="img" aria-label="Ilja's head as a 3D Gaussian splat. Drag to turn it.">
+      <img src="assets/head/poster.webp" alt="" width="220" height="220" decoding="async" fetchpriority="low">
+    </div>
+    <figcaption><span class="me-switch" role="group" aria-label="Show the head as" hidden><button type="button" data-mode="splat" aria-pressed="true">splat</button> or <button type="button" data-mode="mesh" aria-pressed="false">mesh</button></span></figcaption>
+  </figure>
+  <h1>Ilja Safronovs</h1>
+  <p class="intro">R&amp;D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360. Riga, Latvia.</p>
+  <p class="links">
+    <a class="screen" href="resume.pdf">PDF</a>
+    <a class="screen" href="certificates/">Certificates</a>
+    <a href="mailto:ilya.safronos@gmail.com"><span class="screen">Email</span><span class="print">ilya.safronos@gmail.com</span></a>
+    <a href="https://www.linkedin.com/in/ilja-safronovs" rel="me"><span class="screen">LinkedIn</span><span class="print">linkedin.com/in/ilja-safronovs</span></a>
+    <a href="https://github.com/ilyaeis" rel="me"><span class="screen">GitHub</span><span class="print">github.com/ilyaeis</span></a>
+    <a class="print" href="https://ilyaeis.github.io/">ilyaeis.github.io</a>
+  </p>
+  <p class="intro">I am a life-long student. I enjoy learning, solving problems and exploring. At Giraffe360 I work on Gaussian splatting: our pipeline takes 360° panoramas, fisheye images and LiDAR scans of a home and turns them into a 3D scene, and that scene into video. I write PyTorch and CUDA, read new papers, and do a lot of the R in R&amp;D. I also study financial engineering, because I wanted to learn much more about maths and finance.</p>
 
-    <section>
-        <h2>Experience</h2>
-        <div class="job">
-            <p class="head"><span><strong>Giraffe360</strong>, R&amp;D engineer</span> <span class="dates">Riga, <time datetime="2025-07">Jul 2025</time> to present</span></p>
-            <p class="note">Giraffe360 makes cameras and software for real-estate virtual tours. I am in the R&amp;D team, on the 3D reconstruction pipeline: camera poses from structure from motion and bundle adjustment (COLMAP), Gaussian splat training with gsplat, and the camera paths of the videos.</p>
-            <ul>
-                <li><strong>Blurry windows, outdoor views and mirrors in our 3D videos.</strong> I found the cause and changed our training code until the haze and floaters were gone. Builds on the team's earlier window masks. <strong>Default in all Giraffe360 Gaussian splat videos since June 2026.</strong> Before and after: <a href="https://www.instagram.com/p/DZsNRB8o772/">instagram.com/p/DZsNRB8o772</a></li>
-                <li><strong>Our training defaults use my Gaussian pruning and relocation rules</strong> (Jan to Jul 2026), inside an MCMC training strategy. They build on Taming 3DGS (Mallick et al., 2024), which I had implemented from the paper, and on the team's influence tracking: a Gaussian that adds little to the renders gets pruned or relocated. My relocation rule is part of the Jul 2026 default set; together they train 13 to 16 % fewer Gaussians at equal or better quality.</li>
-                <li><strong>Made our full 3D pipeline faster: from 2&nbsp;h 30&nbsp;min to 1&nbsp;h 30&nbsp;min</strong>, even after new steps were added. Training alone got 8.6 % faster on an RTX 3090 at the same quality, by dropping a per-step opacity cull. I have cut the pipeline&rsquo;s releases since September 2026.</li>
-                <li><strong>Implemented Analytic-Splatting (Liang et al., 2024) in our gsplat fork</strong>: CUDA forward and backward kernels, written from the paper. We use it for downsampling.</li>
-                <li><strong>Led three engineers on a new 3D reconstruction feature</strong> (Oct 2026). Most of the code is mine, from the camera poses (SfM and bundle adjustment) to the training recipe; I reviewed and merged theirs and cut the release. In production. Before that, I mentored a junior engineer; his denser LiDAR depth has been our depth prior since October 2026.</li>
-                <li><strong>Looped drone video</strong>: a virtual camera flight, one loop per room. My idea from the Feb 2026 hackathon. I wrote the camera path and reworked the video pipeline. The look was worked out with the designers. <strong>It is a product now</strong>: <a href="https://www.instagram.com/giraffe360/reel/Dd9ODBVIHhE/">instagram.com/giraffe360/reel/Dd9ODBVIHhE</a>. I also trained <strong>the outside 3D reconstruction for the Gen5 Camera</strong> and improved the reconstruction behind the 3D Walkthrough: <a href="https://www.youtube.com/watch?v=By2QldZJjGw">youtu.be/By2QldZJjGw</a></li>
-                <li><strong>A Rust/wgpu splat viewer that other apps can embed and control</strong> (May 2026). It swaps and combines PLY scenes live. <strong>Team tools</strong>: an experiment runner where an AI agent starts and tracks trainings on a local GPU, and an MCP server (Node.js) for our task board.</li>
-            </ul>
-        </div>
-    </section>
+  <section class="part" id="experience">
+    <h2>Experience</h2>
+    <div class="body">
+      <div class="item">
+        <p><strong>Giraffe360</strong>, Junior Software Engineer in the R&amp;D team<br>Riga, July 2025 to present</p>
+        <ul>
+          <li><strong>Fixed blurry windows, outdoor views and mirrors in our 3D videos.</strong> I found the cause and changed our training code until the haze and floaters were gone. Builds on the team&rsquo;s earlier window masks. Default in all Giraffe360 Gaussian splat videos since June 2026. <a href="https://www.instagram.com/p/DZsNRB8o772/">Before and after</a></li>
+          <li><strong>Trained the outside 3D reconstruction for the Gen5 Camera</strong> and improved the reconstruction behind the 3D Walkthrough. <a href="https://www.instagram.com/p/DgaFXZWInQc/">Outside drone video</a>, <a href="https://www.instagram.com/p/DgNehZBIr6F/">3D Walkthrough</a></li>
+          <li><strong>Led three engineers on a new 3D reconstruction feature</strong> (October 2026), now in production. Most of the code is mine, from the camera poses (SfM and bundle adjustment) to the training recipe; I reviewed and merged theirs and cut the release. Before that, I mentored a junior engineer; their denser LiDAR depth has been our depth prior since October 2026.</li>
+          <li><strong>Looped drone video</strong>, one virtual flight per room. It started as my idea at the February 2026 hackathon. I wrote the camera path and reworked the video pipeline; the look was worked out with the designers. It is a product now. <a href="https://www.instagram.com/p/Dd9ODBVIHhE/">Looped drone video</a></li>
+          <li><strong>Made the full 3D pipeline faster: from 2&nbsp;h 30&nbsp;min to 1&nbsp;h 30&nbsp;min</strong>, even after new steps were added. Training alone got 8.6&nbsp;% faster on an RTX 3090 at the same quality, by dropping a per-step opacity cull. I have cut the pipeline&rsquo;s releases since September 2026.</li>
+          <li><strong>Our training defaults use my Gaussian pruning and relocation rules</strong> (January to July 2026), inside an MCMC training strategy. They build on the team&rsquo;s influence tracking: a Gaussian that adds little to the renders gets pruned or relocated. Together they train 13 to 16&nbsp;% fewer Gaussians at equal or better quality.</li>
+          <li><strong>Implemented Taming 3DGS (Mallick et al., 2024) and Analytic-Splatting (Liang et al., 2024) from the papers.</strong> For Analytic-Splatting I wrote the CUDA forward and backward kernels in our gsplat fork. We use it for downsampling.</li>
+          <li><strong>Built a Rust/wgpu splat viewer that other apps can embed and control</strong> (May 2026), an experiment runner where an AI agent starts and tracks trainings on a local GPU, and an MCP server (Node.js) for our task board.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <p><strong>Verba</strong>, Jeweler, self-employed<br>November 2024 to June 2025</p>
+        <p>Jewelry making and direct work with customers.</p>
+      </div>
+      <div class="item">
+        <p><strong>Verba</strong>, Amateur Jeweler, self-employed<br>Riga, May 2023 to June 2024</p>
+        <p>My first jewelry work.</p>
+      </div>
+    </div>
+  </section>
 
-    <section>
-        <h2>Education</h2>
-        <p class="head"><span><strong>Riga Technical University</strong>, Professional Bachelor, Financial Engineering</span> <span class="dates"><time datetime="2024">2024</time> to <time datetime="2028">2028</time> (expected)</span></p>
-        <p class="line">Probability, statistics, stochastic analysis, Monte Carlo methods, algorithms, databases.</p>
-        <p class="head"><span><strong>AI Talent Program</strong> (Ponder)</span> <span class="dates"><time datetime="2024-10">Oct 2024</time> to <time datetime="2025-07">Jul 2025</time></span></p>
-        <p class="line">C++, Python, maths and AI, with mentors from industry. That is how I got the Giraffe360 job.</p>
-        <p class="head"><span><strong>Riga State Classical Gymnasium</strong>, programming and mathematics track</span></p>
-        <p class="line">State mathematics olympiads. Small Mathematics University (University of Latvia).</p>
-    </section>
+  <section class="part" id="education">
+    <h2>Education</h2>
+    <div class="body">
+      <div class="item">
+        <p><strong>Riga Technical University</strong>, Professional Bachelor, Financial Engineering<br>September 2024 to June 2028 (expected)</p>
+        <p>Probability, statistics, stochastic analysis, Monte Carlo methods, econometrics, numerical analysis, differential equations, algorithms, data structures, databases.</p>
+      </div>
+      <div class="item">
+        <p><strong>AI Talent Program</strong>, Ponder<br>October 2024 to July 2025</p>
+        <p>84 hours of Python, C++, maths and AI, with mentors from industry: neural networks, CNNs, GANs, VAEs, transformers. That is how I got to Giraffe360. <a href="https://ilyaeis.github.io/certificates/#ai-talent">Certificate</a></p>
+      </div>
+      <div class="item">
+        <p><strong>Riga State Classical Gymnasium</strong>, programming and mathematics track<br>2021 to 2024</p>
+        <p>State mathematics olympiads. Small Mathematics University (University of Latvia).</p>
+      </div>
+    </div>
+  </section>
 
-    <section>
-        <h2>Code</h2>
-        <p class="line">Side projects and coursework are on GitHub: <a href="https://github.com/ilyaeis">github.com/ilyaeis</a> (C++, Python, JavaScript).</p>
-    </section>
+  <section class="part" id="certificates">
+    <h2>Certificates</h2>
+    <div class="body">
+      <div class="item">
+        <p><a href="https://ilyaeis.github.io/certificates/#ai-talent">AI Talent Program</a><br>Liepāja Technology Cluster, July 2025</p>
+        <p>84 hours. Python 99&nbsp;%, C++ 97&nbsp;%, maths for AI 95&nbsp;%, AI 63&nbsp;%.</p>
+      </div>
+      <div class="item">
+        <p><a href="https://ilyaeis.github.io/certificates/#forecasting">Forecasting Economic Processes</a><br>Riga Technical University, June 2025</p>
+        <p>160 hours, 6 ECTS, exam grade 8. Regression, ARIMA, GARCH, VAR and ARDL, with the last tasks on a high-performance computing system.</p>
+      </div>
+      <div class="item">
+        <p><a href="https://ilyaeis.github.io/certificates/#youthpass">Youthpass, Erasmus+</a><br>Asociatia CPDIS, May 2025</p>
+        <p>Five days in Vatra Dornei, Romania, with 28 youth workers from six countries. We made a board game, Deeper into the Forest.</p>
+      </div>
+      <div class="item">
+        <p><a href="https://ilyaeis.github.io/certificates/#google-cybersecurity">Google Cybersecurity</a><br>Coursera, October 2024</p>
+        <p>170 hours. Python, Linux, SQL, SIEM tools and intrusion detection, with hands-on labs.</p>
+      </div>
+    </div>
+  </section>
 
-    <section>
-        <h2>Skills</h2>
-        <p class="line">3D: Gaussian splatting with gsplat (MCMC, pruning and relocation, custom CUDA kernels), SfM and bundle adjustment with COLMAP, equirectangular and fisheye camera models, LiDAR depth priors.</p>
-        <p class="line">Python, C++, CUDA, PyTorch, gsplat, Rust/wgpu, Dart/Flutter, JavaScript/three.js, Java, SQL.</p>
-        <p class="line">Linux, Docker, Git and GitLab CI, AWS S3, Node.js (MCP servers).</p>
-        <p class="line">Latvian, English, Russian.</p>
-    </section>
+  <section class="part" id="skills">
+    <h2>Skills</h2>
+    <div class="body">
+      <div class="item lines">
+        <p><strong>With people.</strong> Teamwork, problem solving, communication, curiosity, leadership.</p>
+        <p><strong>3D.</strong> Gaussian splatting with gsplat (MCMC, pruning and relocation, custom CUDA kernels), 3D reconstruction, computer vision, structure from motion and bundle adjustment with COLMAP, equirectangular and fisheye camera models, LiDAR depth priors.</p>
+        <p><strong>Machine learning.</strong> PyTorch, deep learning, neural networks, CNNs, GANs, VAEs, transformers.</p>
+        <p><strong>Programming.</strong> Python, C++, CUDA, Rust/wgpu, JavaScript/three.js, Java, SQL, R, Dart/Flutter, algorithms, data structures.</p>
+        <p><strong>Maths and finance.</strong> Statistics, probability, econometrics, time series and economic forecasting, Monte Carlo simulation, numerical analysis, differential equations, financial engineering, financial analysis, data analysis.</p>
+        <p><strong>Tools.</strong> Linux, Docker, Git and GitLab CI, AWS S3, Node.js (MCP servers), high-performance computing, Microsoft Excel.</p>
+        <p><strong>Security.</strong> SIEM, incident response, intrusion detection, risk management.</p>
+        <p><strong>Craft.</strong> Jewelry making, understanding what a customer needs.</p>
+        <p><strong>Languages.</strong> Latvian, English, Russian.</p>
+      </div>
+    </div>
+  </section>
 
-    <p class="credit">With the R&amp;D team at Giraffe360. Methods build on Taming 3DGS (Mallick et al., 2024) and Analytic-Splatting (Liang et al., 2024).</p>
+  <section class="part" id="code">
+    <h2>Code</h2>
+    <div class="body">
+      <p>Side projects and coursework are on <a href="https://github.com/ilyaeis">github.com/ilyaeis</a> (C++, Python, JavaScript).</p>
+      <p>With the R&amp;D team at Giraffe360. Methods build on Taming 3DGS (Mallick et al., 2024) and Analytic-Splatting (Liang et al., 2024).</p>
+    </div>
+  </section>
 </main>
 
 <script>
