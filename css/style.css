@@ -50,7 +50,7 @@ p > a, li > a, .links a { display: inline-block; padding: 10px 0; margin: -10px 
 
 /* home */
 .hero h1 { max-width: 18ch; margin: 32px 0 20px; }
-.why { margin-bottom: 12px; }
+.why { max-width: 40rem; margin-bottom: 12px; text-wrap: pretty; }
 .grid { list-style: none; display: grid; gap: 40px 24px; margin: 64px 0; }
 @media (min-width: 640px) { .grid { grid-template-columns: 1fr 1fr; } }
 .grid a { display: block; padding: 0; margin: 0; color: var(--fg); font-weight: 400; }
