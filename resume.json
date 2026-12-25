@@ -190,5 +190,11 @@
     "canonical": "https://ilyaeis.github.io/resume.html",
     "version": "v1.1.0",
     "lastModified": "2026-12-25"
-  }
+  },
+  "projects": [
+    {
+      "name": "Study app",
+      "description": "I built an app for my own studies: short chapters with exercises, on my phone."
+    }
+  ]
 }

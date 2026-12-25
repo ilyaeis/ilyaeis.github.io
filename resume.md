@@ -72,4 +72,4 @@ Took part in state mathematics olympiads and the Small Mathematics University (U
 
 ## Code
 
-Side projects and coursework are on [github.com/ilyaeis](https://github.com/ilyaeis) (C++, Python, JavaScript).
+I built an app for my own studies: short chapters with exercises, on my phone. Side projects and coursework are on [github.com/ilyaeis](https://github.com/ilyaeis) (C++, Python, JavaScript).
