@@ -1,41 +1,50 @@
-/* One style for every page: black, white and one forest green. One font (Inter,
-   400 and 600) and three sizes. Green means: you can click it. */
+/* One style for every page. Two of each: colours (ink on white), sizes, weights
+   and spacings. All text is lower case except .name. An underline means: you can
+   click it. The HTML keeps normal case, so search and screen readers get it. */
 
 :root {
-  --bg: #000;
-  --fg: #fff;
-  --green: #23862f;     /* 4.5:1 on black and on white */
-  --s1: 1.0625rem;      /* text */
-  --s2: 1.375rem;       /* section titles */
-  --s3: clamp(2.25rem, 1.2rem + 4.4vw, 4rem);   /* page title */
-  color-scheme: dark;
+  --bg: #fff;
+  --fg: #111;
+  --s1: 1rem;           /* text */
+  --s2: 1.5rem;         /* titles */
+  --in: 1rem;           /* space inside a group */
+  --out: 3rem;          /* space between groups */
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { background: var(--bg); color: var(--fg); -webkit-text-size-adjust: 100%; }
-body { font: 400 var(--s1)/1.5 Inter, system-ui, sans-serif; }
-main { max-width: 64rem; margin: 0 auto; padding: 48px 16px 64px; }
-@media (min-width: 700px) { main { padding-top: 72px; } }
+body { font: 400 var(--s1)/1.5 Inter, system-ui, sans-serif; text-transform: lowercase; overflow-wrap: break-word; }
+main { max-width: 47rem; margin: 0 auto; padding: var(--out) var(--in); }
+.name { text-transform: none; }
 
-h1 { font-size: var(--s3); font-weight: 600; line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance; }
-h2 { font-size: var(--s2); font-weight: 600; line-height: 1.25; }
+h1, h2 { font-size: var(--s2); font-weight: 600; line-height: 1.25; letter-spacing: -0.02em; }
+p { text-wrap: pretty; }
 strong { font-weight: 600; }
-img { display: block; width: 100%; height: auto; border-radius: 4px; }
+img { display: block; width: 100%; height: auto; }
+
+/* spacing: --in between neighbours, --out between groups */
+main > * + *, section > * + *, .body > * + *, .lines > * + *, li + li { margin-top: var(--in); }
+main > * + section, .hero h1, .grid > li + li { margin-top: var(--out); }
 
 /* links: the padding gives a 44 px touch target, the margin takes it back */
-a, .me-switch button { color: var(--green); text-decoration: none; font-weight: 600; }
-a:hover, .me-switch button:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+a, .me-switch button { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover, .me-switch button:hover { text-decoration-thickness: 2px; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
 p > a, li > a, .links a { display: inline-block; padding: 10px 0; margin: -10px 0; }
-.links { display: flex; flex-wrap: wrap; gap: 0 24px; }
-@media screen and (max-width: 479px) { .links { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; } }
-.links a { margin: 0; min-width: 44px; }
+.links, .links > span { display: flex; flex-wrap: wrap; column-gap: var(--in); }
+.links a { padding-inline: 3px; margin: 0 -3px; }
+.links a[href$=".pdf"] { padding-inline: 9px; margin-inline: -9px; }
+.links { margin-block: calc(var(--in) - 10px) -10px; }
 .print, .links a.print { display: none; }
 
 /* the head (js/head.js over a poster still). A soft oval mask fades the
    shoulders, so no splat edge meets the box edge. */
-.me { float: right; width: 120px; margin: 0 0 16px 16px; text-align: center; }
-@media (min-width: 700px) { .me { width: 220px; margin-left: 32px; } }
+/* phone: the masked corner of the picture may reach over the text column,
+   so the longest line beside it fits at 360 px */
+.me { float: right; width: 7.5rem; margin: -1rem 0 0 -0.75rem; text-align: center; }
+@media (min-width: 700px) { .me { width: 9rem; margin-left: var(--in); } }
+@media (max-width: 379px) { .me { width: 7rem; margin-top: 0; } }
 .me-stage { position: relative; aspect-ratio: 1; touch-action: pan-y; user-select: none; -webkit-user-select: none;
   -webkit-mask-image: radial-gradient(ellipse 50% 56% at 50% 42%, #000 72%, transparent 100%); mask-image: radial-gradient(ellipse 50% 56% at 50% 42%, #000 72%, transparent 100%); }
 .me-stage.live { cursor: grab; }
@@ -44,58 +53,40 @@ p > a, li > a, .links a { display: inline-block; padding: 10px 0; margin: -10px 
 .me-stage canvas, .me-stage.live img { opacity: 0; }
 .me-stage.live canvas { opacity: 1; }
 .me figcaption { min-height: 1.5em; white-space: nowrap; }
-.me-switch button { font: inherit; font-weight: 600; background: none; border: 0; cursor: pointer; min-width: 44px; padding: 10px 0; margin: -10px 0; }
-.me-switch button[aria-pressed="true"] { color: var(--fg); text-decoration: none; cursor: default; }
+.me-switch button { font: inherit; text-transform: inherit; background: none; border: 0; cursor: pointer; padding: 10px 4px; margin: -10px -4px; }
+.me-switch button[aria-pressed="true"] { font-weight: 600; text-decoration: none; cursor: default; }
 .me-switch button[aria-busy="true"] { opacity: 0.6; }
 
-/* home */
-.hero h1 { max-width: 18ch; margin: 32px 0 20px; }
-.why { max-width: 40rem; margin-bottom: 12px; text-wrap: pretty; }
-.grid { list-style: none; display: grid; gap: 40px 24px; margin: 64px 0; }
-@media (min-width: 640px) { .grid { grid-template-columns: 1fr 1fr; } }
-.grid a { display: block; padding: 0; margin: 0; color: var(--fg); font-weight: 400; }
-.grid a:hover { text-decoration: none; }
-.grid strong { color: var(--green); }
-.grid a:hover strong { text-decoration: underline; text-underline-offset: 0.2em; }
-.grid img { margin-bottom: 12px; }
-.lines, .note { max-width: 40rem; }
-.note { margin-top: 40px; }
-.note + .grid { margin-top: 24px; }
-.lines p + p { margin-top: 12px; }
-
-/* resume and certificates: title on the left, text on the right */
-.back { margin-bottom: 40px; }
-.intro { max-width: 40rem; margin-top: 16px; text-wrap: pretty; }
-section.part { margin-top: 56px; clear: both; }
-section.part > h2 { margin-bottom: 16px; }
-.item + .item { margin-top: 28px; }
-.item ul { padding-left: 1.1em; }
-.item li { margin-top: 10px; }
-.item li::marker { color: var(--green); }
-.cert img { max-width: 20rem; margin-top: 16px; }
-@media (min-width: 900px) {
-  section.part { display: grid; grid-template-columns: 13rem minmax(0, 1fr); column-gap: 32px; }
-  section.part > .body { max-width: 44rem; }
+/* home: the pictures */
+.grid { list-style: none; }
+.grid a { display: block; padding: 0; margin: 0; text-decoration: none; }
+.grid strong { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.grid a:hover strong { text-decoration-thickness: 2px; }
+.grid img { margin-bottom: var(--in); }
+@media (min-width: 640px) {
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--out) var(--in); }
+  .grid > li + li { margin-top: 0; }
 }
 
-/* print: A4, black on white; ?print=dark gives white on black */
+/* resume and certificates */
+section.part { clear: both; }
+.item > * + * { margin-top: 0; }
+.item ul { margin-top: var(--in); padding-left: var(--in); }
+.cert img { max-width: 20rem; }
+
+/* print: A4, normal case; ?print=dark gives white on black */
 @media print {
   @page { size: A4; margin: 0; }
-  :root { --bg: #fff; --fg: #000; --s1: 9.6pt; --s2: 12pt; --s3: 24pt; color-scheme: light; }
+  :root { --fg: #000; --s1: 9.6pt; --s2: 14pt; --in: 4pt; --out: 12pt; }
   html.print-dark { --bg: #000; --fg: #fff; }
   html, body { background: var(--bg); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  body { line-height: 1.38; }
+  body { line-height: 1.38; text-transform: none; }
   main { max-width: none; padding: 13mm 16mm; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-  a, p > a, li > a, .links a { display: inline; padding: 0; margin: 0; }
+  a, p > a, li > a, .links a { display: inline; padding: 0; margin: 0; text-underline-offset: 0.12em; }
   .me, .back, .screen, .links a.screen { display: none; }
   .print, .links a.print { display: inline; }
-  .lines p + p { margin-top: 2pt; }
-  .lines { max-width: none; }
-  .links { gap: 0 14pt; margin-top: 3pt; }
-  .intro { max-width: none; margin-top: 7pt; }
-  section.part { display: block; margin-top: 13pt; }
-  section.part > h2 { margin-bottom: 4pt; break-after: avoid; }
-  .item + .item { margin-top: 7pt; }
-  .item li { margin-top: 3pt; break-inside: avoid; }
-  .item > p:first-child { break-after: avoid; }
+  .links { gap: 0 var(--out); margin-block: var(--in) 0; }
+  .item ul { padding-left: var(--out); }
+  .item li { break-inside: avoid; }
+  h2, .item > p:first-child { break-after: avoid; }
 }
