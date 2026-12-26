@@ -1,6 +1,6 @@
 # Ilja Safronovs
 
-R&D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360 since July 2025. Riga, Latvia.
+Junior R&D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360 since July 2025. Riga, Latvia.
 
 [ilya.safronos@gmail.com](mailto:ilya.safronos@gmail.com) | [ilyaeis.github.io](https://ilyaeis.github.io/) | [LinkedIn](https://www.linkedin.com/in/ilja-safronovs) | [GitHub](https://github.com/ilyaeis)
 
@@ -8,7 +8,7 @@ I am a life-long student. I enjoy learning, solving problems and exploring. At G
 
 ## Experience
 
-### Giraffe360, R&D Engineer
+### Giraffe360, Junior R&D Engineer
 
 Riga, July 2025 to present
 
