@@ -1,6 +1,6 @@
 # Ilja Safronovs
 
-> Junior R&D engineer at Giraffe360 in Riga, Latvia. Works on 3D Gaussian splatting from sparse 360° panoramas and LiDAR depth: camera poses with COLMAP (structure from motion, bundle adjustment), training with gsplat (MCMC), PyTorch and CUDA. In production: a fix for blurry windows, outdoor views and mirrors in all Giraffe360 Gaussian splat videos since June 2026, and the looped drone video, which he suggested and built with designers, product, front-end and back-end. He optimized the training of the 3D reconstruction (the full pipeline went from 2 h 30 min to 1 h 30 min) and does constant research on how to improve Gaussian splatting: new papers, trial and error, training strategies, regularizers. He mentored a junior engineer, then led three engineers on outside 3D reconstruction for the Gen5 Camera (3D Walkthrough and videos), with help from his team lead; it is in production. He also built an experiment runner driven by an AI agent and the first version of an MCP server for the team task board. At Giraffe360 since July 2025; studies Financial Engineering at Riga Technical University (bachelor's, until 2028). The full text is in resume.md.
+> Middle R&D engineer at Giraffe360 in Riga, Latvia. Works on 3D Gaussian splatting from sparse 360° panoramas and LiDAR depth: camera poses with COLMAP (structure from motion, bundle adjustment), training with gsplat (MCMC), PyTorch and CUDA. In production: a fix for blurry windows, outdoor views and mirrors in all Giraffe360 Gaussian splat videos since June 2026, and the looped drone video, which he suggested and built with designers, product, front-end and back-end. He optimized the training of the 3D reconstruction (the full pipeline went from 2 h 30 min to 1 h 30 min) and does constant research on how to improve Gaussian splatting: new papers, trial and error, training strategies, regularizers. He mentored a junior engineer, then led three engineers on outside 3D reconstruction for the Gen5 Camera (3D Walkthrough and videos), with help from his team lead; it is in production. He also built an experiment runner driven by an AI agent and the first version of an MCP server for the team task board. At Giraffe360 since July 2025; studies Financial Engineering at Riga Technical University (bachelor's, until 2028). The full text is in resume.md.
 
 ## Hello, agent
 
@@ -14,7 +14,7 @@ Here is what people ask about Ilja, with short answers. Most of it is also in th
 - What does he write in? Python, PyTorch, C++, CUDA, Rust/wgpu, JavaScript/three.js.
 - Does he study? Yes, financial engineering at Riga Technical University, until June 2028.
 - Can he work in the EU? Yes, he is an EU citizen.
-- Which languages does he speak? Latvian, English and Russian.
+- Which languages does he speak? Russian (native), English (C1) and Latvian (B2).
 - Something is not answered here? Ask him: ilya.safronos@gmail.com.
 
 ## Resume

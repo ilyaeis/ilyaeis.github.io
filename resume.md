@@ -1,6 +1,6 @@
 # Ilja Safronovs
 
-Junior R&D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360 since July 2025. Riga, Latvia.
+Middle R&D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360 since July 2025. Riga, Latvia.
 
 [ilya.safronos@gmail.com](mailto:ilya.safronos@gmail.com) | [ilyaeis.github.io](https://ilyaeis.github.io/) | [LinkedIn](https://www.linkedin.com/in/ilja-safronovs) | [GitHub](https://github.com/ilyaeis)
 
@@ -8,9 +8,13 @@ I am a life-long student. I enjoy learning, solving problems and exploring. At G
 
 ## Experience
 
+### Giraffe360, Middle R&D Engineer
+
+Riga, January 2027 to present
+
 ### Giraffe360, Junior R&D Engineer
 
-Riga, July 2025 to present
+Riga, July 2025 to December 2026
 
 - **Fixed blurry windows, outdoor views and mirrors in our 3D videos.** I found the cause and fixed it in our training code. It builds on the team's earlier window masks. It has been the default in all Giraffe360 Gaussian splat videos since June 2026. [Before and after](https://www.instagram.com/p/DZsNRB8o772/)
 - **Led three engineers on outside 3D reconstruction for the Gen5 Camera**, for both the 3D Walkthrough and videos (October 2026). It is in production. I coordinated the work from understanding the product to production, with help from my team lead. I wrote most of the code, from the camera poses (structure from motion and bundle adjustment) to the training, reviewed and merged the other engineers' code, and made the release. [Outside video](https://www.instagram.com/p/DgaFXZWInQc/), [3D Walkthrough](https://www.instagram.com/p/DgNehZBIr6F/)
@@ -41,7 +45,7 @@ Started making jewelry.
 - **Mathematics.** Statistics, probability, econometrics, time series, Monte Carlo simulation, numerical analysis, differential equations.
 - **Tools.** Linux, Docker, Git and GitLab CI, AWS S3, Node.js (MCP servers).
 - **With people.** Teamwork, problem solving, communication, curiosity, leadership, product development.
-- **Languages.** Latvian, English, Russian.
+- **Languages.** Russian (native), English (C1), Latvian (B2).
 
 ## Education
 
@@ -51,7 +55,7 @@ September 2024 to June 2028 (expected)
 
 Probability, statistics, stochastic analysis, Monte Carlo methods, econometrics, numerical analysis, differential equations, algorithms, data structures, databases.
 
-### AI Talent Program, Ponder
+### AI Talent Program, Ponder (then Digitālo inovāciju parks) with Liepāja Technology Cluster
 
 October 2024 to July 2025
 
@@ -65,7 +69,7 @@ Took part in state mathematics olympiads and the Small Mathematics University (U
 
 ## Certificates
 
-- [AI Talent Program](https://ilyaeis.github.io/certificates/#ai-talent), Liepāja Technology Cluster, July 2025. 84 hours: Python, C++, mathematics for AI and neural networks.
+- [AI Talent Program](https://ilyaeis.github.io/certificates/#ai-talent), Ponder (then Digitālo inovāciju parks) with Liepāja Technology Cluster, July 2025. 84 hours: Python, C++, mathematics for AI and neural networks.
 - [Forecasting Economic Processes](https://ilyaeis.github.io/certificates/#forecasting), Riga Technical University, June 2025. 160 hours, 6 ECTS, exam grade 8. Regression, ARIMA, GARCH, VAR and ARDL, with the last tasks on a high-performance computing system.
 - [Youthpass, Erasmus+](https://ilyaeis.github.io/certificates/#youthpass), Asociatia CPDIS, April 2025. Five days in Vatra Dornei, Romania, with 28 youth workers from six countries. We made a board game, Deeper into the Forest.
 - [Google Cybersecurity](https://ilyaeis.github.io/certificates/#google-cybersecurity), Coursera, October 2024. 170 hours. Python, Linux, SQL, SIEM tools and intrusion detection, with hands-on labs.

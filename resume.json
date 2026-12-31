@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/jsonresume.org/master/packages/schema/schema.json",
   "basics": {
     "name": "Ilja Safronovs",
-    "label": "Junior R&D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360 since July 2025. Riga, Latvia.",
+    "label": "Middle R&D engineer in 3D reconstruction (Gaussian splatting) at Giraffe360 since July 2025. Riga, Latvia.",
     "email": "ilya.safronos@gmail.com",
     "url": "https://ilyaeis.github.io/",
     "summary": "I am a life-long student. I enjoy learning, solving problems and exploring. At Giraffe360 I work on Gaussian splatting: our pipeline takes 360° panoramas, fisheye images and LiDAR scans of a home and turns them into a 3D scene, and that scene into video. I develop algorithms in PyTorch and CUDA and read new papers. I also study financial engineering, to learn more mathematics and finance.",
@@ -25,8 +25,16 @@
   "work": [
     {
       "name": "Giraffe360",
+      "position": "Middle R&D Engineer",
+      "startDate": "2027-01",
+      "url": "https://www.giraffe360.com/",
+      "location": "Riga"
+    },
+    {
+      "name": "Giraffe360",
       "position": "Junior R&D Engineer",
       "startDate": "2025-07",
+      "endDate": "2026-12",
       "url": "https://www.giraffe360.com/",
       "location": "Riga",
       "highlights": [
@@ -131,7 +139,7 @@
       "studyType": "Professional Bachelor"
     },
     {
-      "institution": "Ponder",
+      "institution": "Ponder (then Digitālo inovāciju parks) with Liepāja Technology Cluster",
       "area": "AI Talent Program",
       "startDate": "2024-10",
       "endDate": "2025-07",
@@ -153,7 +161,7 @@
     {
       "name": "AI Talent Program",
       "date": "2025-07",
-      "issuer": "Liepāja Technology Cluster",
+      "issuer": "Ponder (then Digitālo inovāciju parks) with Liepāja Technology Cluster",
       "url": "https://ilyaeis.github.io/certificates/#ai-talent"
     },
     {
@@ -177,19 +185,22 @@
   ],
   "languages": [
     {
-      "language": "Latvian"
+      "language": "Latvian",
+      "fluency": "B2"
     },
     {
-      "language": "English"
+      "language": "English",
+      "fluency": "C1"
     },
     {
-      "language": "Russian"
+      "language": "Russian",
+      "fluency": "Native"
     }
   ],
   "meta": {
     "canonical": "https://ilyaeis.github.io/resume.html",
     "version": "v1.1.0",
-    "lastModified": "2026-12-25"
+    "lastModified": "2026-12-31"
   },
   "projects": [
     {
